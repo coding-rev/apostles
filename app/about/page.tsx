@@ -9,9 +9,9 @@ export default function About() {
 
       <main className="flex-1 bg-gradient-to-r from-[#0e1a28] to-[#0b1622]">
         {/* 1. Hero Section with Background */}
-        <section className="py-8">
+        <section className="py-4 md:py-8 px-4 md:px-0">
           <div className="max-w-7xl mx-auto">
-            <div className="relative h-[200px] md:h-[240px] w-full flex items-center justify-center overflow-hidden rounded-sm shadow-2xl bg-black">
+            <div className="relative h-[150px] md:h-[200px] lg:h-[240px] w-full flex items-center justify-center overflow-hidden rounded-sm shadow-2xl bg-black">
 
               {/* Background Image – fully visible */}
               <Image
@@ -23,7 +23,7 @@ export default function About() {
               />
               {/* Hero Text */}
               <div className="relative z-20 text-center">
-                <h1 className="text-5xl md:text-7xl font-bold tracking-tight text-white">
+                <h1 className="text-3xl md:text-5xl lg:text-7xl font-bold tracking-tight text-white">
                   Mi Camino
                 </h1>
               </div>
@@ -33,8 +33,8 @@ export default function About() {
         </section>
 
         {/* 2. Ikigai Section */}
-        <section className="py-20 px-6 max-w-7xl mx-auto bg-gradient-to-r from-[#0e1a28] to-[#0b1622]">
-          <div className="grid md:grid-cols-3 gap-12 items-center text-sm leading-relaxed text-slate-300">
+        <section className="py-12 md:py-20 px-4 md:px-6 max-w-7xl mx-auto bg-gradient-to-r from-[#0e1a28] to-[#0b1622]">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-12 items-center text-xs md:text-sm leading-relaxed text-slate-300">
             {/* Left Column */}
             <div className="text-right font-bold space-y-6">
               <p>
@@ -83,16 +83,16 @@ export default function About() {
         </section>
 
         {/* 3. Vocation Video Grid Section */}
-        <section className="py-6 bg-gradient-to-r from-[#0e1a28] to-[#0b1622] px-6">
+        <section className="py-6 bg-gradient-to-r from-[#0e1a28] to-[#0b1622] px-4 md:px-6">
           <div className="max-w-7xl mx-auto">
-            <h2 className="text-5xl font-bold text-center mb-16 text-slate-500">
+            <h2 className="text-2xl md:text-4xl lg:text-5xl font-bold text-center mb-8 md:mb-16 text-slate-500">
               Anteriormente he respondido a mi vocación así:
             </h2>
 
-            <div className="space-y-20">
+            <div className="space-y-12 md:space-y-20">
 
               {/* Row 1: Predicación (VIDEOS) */}
-              <div className="grid md:grid-cols-4 gap-6 items-center">
+              <div className="grid grid-cols-1 md:grid-cols-4 gap-6 items-center">
                 <div className="md:col-span-3 grid grid-cols-3 gap-4">
                   {[
                     "https://www.youtube.com/embed/JDkH15QDJsc",

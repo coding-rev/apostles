@@ -1,0 +1,73 @@
+"use client"
+
+import { useState } from "react"
+import Link from "next/link"
+import { usePathname } from "next/navigation"
+import { Menu, X } from "lucide-react"
+
+export default function MobileNav() {
+  const pathname = usePathname()
+  const [isOpen, setIsOpen] = useState(false)
+
+  const navItems = [
+    { href: "/", label: "Home" },
+    { href: "/about", label: "About Me" },
+    { href: "/marco-professional", label: "Marco Professional" },
+    { href: "/huella-academica", label: "Huella Academica" },
+    { href: "/enfasis", label: "Enfasis" },
+  ]
+
+  return (
+    <>
+      <button
+        onClick={() => setIsOpen(!isOpen)}
+        className="md:hidden p-2 text-slate-300 hover:text-blue-500 transition-colors"
+        aria-label="Toggle menu"
+      >
+        {isOpen ? <X size={24} /> : <Menu size={24} />}
+      </button>
+
+      {isOpen && (
+        <>
+          {/* Backdrop */}
+          <div
+            className="fixed inset-0 bg-black/50 z-40 md:hidden"
+            onClick={() => setIsOpen(false)}
+          />
+
+          {/* Mobile menu - slide in from right */}
+          <nav className="fixed top-0 right-0 h-screen w-64 bg-gradient-to-r from-[#0e1a28] to-[#0b1622] z-50 md:hidden flex flex-col animate-in slide-in-from-right duration-300">
+            {/* Close button */}
+            <div className="flex justify-end p-6 border-b border-slate-700">
+              <button
+                onClick={() => setIsOpen(false)}
+                className="text-slate-300 hover:text-white transition-colors"
+                aria-label="Close menu"
+              >
+                <X size={28} />
+              </button>
+            </div>
+
+            {/* Navigation items */}
+            <div className="flex flex-col flex-1 pt-8">
+              {navItems.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className={`px-8 py-4 text-lg font-light transition-colors duration-300 ${
+                    pathname === item.href
+                      ? "text-blue-500 border-l-4 border-blue-500 bg-slate-900/40"
+                      : "text-slate-300 hover:text-blue-500 border-l-4 border-transparent hover:bg-slate-900/20"
+                  }`}
+                  onClick={() => setIsOpen(false)}
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
+          </nav>
+        </>
+      )}
+    </>
+  )
+}

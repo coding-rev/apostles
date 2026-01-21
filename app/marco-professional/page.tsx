@@ -11,7 +11,7 @@ export default function MarcoProfessional() {
         {/* 1. Hero Section */}
         <section className="bg-[#0f172a] pt-8 md:pt-12 pb-6 px-4">
           <div className="max-w-7xl mx-auto">
-            <div className="relative h-[250px] md:h-[350px] w-full flex items-center justify-center overflow-hidden rounded-sm shadow-2xl">
+            <div className="relative h-[250px] md:h-[240px] w-full flex items-center justify-center overflow-hidden rounded-sm shadow-2xl">
               <Image 
                 src="/hero-marco.avif" 
                 alt="Marco Profesional Background" 

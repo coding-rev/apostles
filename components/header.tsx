@@ -2,6 +2,7 @@
 
 import Link from "next/link"
 import { usePathname } from "next/navigation"
+import MobileNav from "./mobile-nav"
 
 export default function Header() {
   const pathname = usePathname()
@@ -15,9 +16,10 @@ export default function Header() {
   ]
 
   return (
-    <header className="bg-gradient-to-r from-[#0e1a28] to-[#0b1622]">
-      <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-center">
-        <nav className="flex items-center gap-10">
+    <header className="bg-gradient-to-r from-[#0e1a28] to-[#0b1622] sticky top-0 z-40">
+      <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-center relative">
+        {/* Desktop Navigation */}
+        <nav className="hidden md:flex items-center gap-10">
           {navItems.map((item) => (
             <Link
               key={item.href}
@@ -38,6 +40,11 @@ export default function Header() {
             </Link>
           ))}
         </nav>
+
+        {/* Mobile Navigation - positioned on the right */}
+        <div className="absolute right-4 md:hidden">
+          <MobileNav />
+        </div>
       </div>
     </header>
   )
