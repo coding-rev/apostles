@@ -38,9 +38,8 @@ export default function MarcoProfessional() {
                 Mi camino académico comenzó con un firme interés en la teología, 
                 motivado por mi vivencia personal en la iglesia. A los 15 años, inicié mi...
               </p>
-              <button className="group text-slate-400 hover:text-white transition-colors text-sm uppercase tracking-widest flex items-center gap-2">
-                <span className="underline decoration-slate-600 group-hover:decoration-white transition-all">Show More</span>
-                <span>→</span>
+              <button className="group text-slate-400 hover:text-blue-700 transition-colors text-sm uppercase tracking-widest flex items-center gap-2">
+                <span className="underline decoration-slate-600 group-hover:decoration-blue-700 transition-all">Show More</span>
               </button>
             </div>
             <div className="relative h-[300px] md:h-[450px] rounded-sm overflow-hidden shadow-2xl order-1 md:order-2">
@@ -71,9 +70,8 @@ export default function MarcoProfessional() {
                 Mi camino vocacional ha sido profundamente influenciado por mi entorno familiar 
                 y mi fe cristiana. Desde joven, fui testigo del ministerio...
               </p>
-              <button className="group text-slate-400 hover:text-white transition-colors text-sm uppercase tracking-widest flex items-center gap-2">
-                <span className="underline decoration-slate-600 group-hover:decoration-white transition-all">Show More</span>
-                <span>→</span>
+              <button className="group text-slate-400 hover:text-blue-700 transition-colors text-sm uppercase tracking-widest flex items-center gap-2">
+                <span className="underline decoration-slate-800 group-hover:decoration-blue-700 transition-all">Show More</span>
               </button>
             </div>
           </div>

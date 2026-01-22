@@ -21,10 +21,10 @@ export default function MobileNav() {
     <>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="md:hidden p-2 text-slate-300 hover:text-blue-500 transition-colors"
+        className="md:hidden py-8 mt-12 flex justify-center items-center text-slate-300 hover:text-blue-500 transition-colors"
         aria-label="Toggle menu"
       >
-        {isOpen ? <X size={24} /> : <Menu size={24} />}
+        {isOpen ? <X size={24} /> : <Menu size={50} />}
       </button>
 
       {isOpen && (

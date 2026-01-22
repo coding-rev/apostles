@@ -1,6 +1,7 @@
 import Header from "@/components/header"
 import Footer from "@/components/footer"
 import Image from "next/image"
+import Link from "next/link"
 
 export default function HuellaAcademica() {
   return (
@@ -10,8 +11,8 @@ export default function HuellaAcademica() {
       <main className="flex-1">
         {/* 1. Hero Section - Matching the Screenshot Style */}
         <section className="bg-[#0f172a] pt-8 md:pt-12 pb-6 px-4">
-          <div className="max-w-8xl mx-auto">
-            <div className="relative h-[250px] md:h-[300px] w-full flex items-center justify-center overflow-hidden shadow-2xl">
+          <div className="max-w-7xl mx-auto">
+            <div className="relative h-[250px] md:h-[240px] w-full flex items-center justify-center overflow-hidden shadow-2xl">
               <Image 
                 src="/academic-hero.avif" 
                 alt="Hueya Académica Background" 
@@ -133,57 +134,71 @@ export default function HuellaAcademica() {
 
         {/* 4. Blog/Research Artifacts Cards */}
         <section className="py-20 px-6 max-w-8xl mx-auto">
+          <div className="mb-10 flex justify-between items-center">
+            <h2 className="text-2xl font-bold text-white">Artifacts & Research</h2>
+            <Link href="/huella-academica/blog" className="text-blue-500 hover:text-blue-400 transition-colors text-sm">
+              View All
+            </Link>
+          </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               {
+                slug: "como-estudiar-la-biblia",
                 img : "/artifact-1.avif",
                 title: "Ensayo sobre 'Como estudiar la Biblia' de Alicia Vargas - (LBPC)",
                 desc: "Ante la extrema socialización de la Biblia, por la que se ha deshumanizado su mensaje y se ha...",
                 stats: { views: 5, comments: 0 }
               },
               {
+                slug: "teologia-latinx",
                 img : "/artifact-2.avif",
                 title: "Importancia de la Teología Latinxs (TALL)",
                 desc: "En el marco de nuestros estudios sobre la teología latinx, hemos estudiado las migraciones hacia los...",
                 stats: { views: 7, comments: 0 }
               },
               {
+                slug: "un-partido-de-barrio",
                 title: "'Un Partido de Barrio' - Declaración Vocacional Revisada (PIF)",
                 desc: "Conocer distintas visiones acerca de lo que la Biblia, la vocación, el bautismo y la eucaristía tienen para...",
                 stats: { views: 7, comments: 0 }
               },
               {
+                slug: "espiritu-libertador",
                 title: "Reseña de \"El Espíritu Libertador\" de Eldin Villafañe - (TAHII)",
                 desc: "INTRODUCCIÓN En el marco de nuestros estudios sobre la historia del cristianismo y el desarrollo de su...",
                 stats: { views: 5, comments: 0 }
               }
             ].map((post, idx) => (
-              <div key={idx} className="bg-white group cursor-pointer overflow-hidden flex flex-col h-full ">
-                <div className="relative h-48 w-full bg-slate-100">
-                  <Image src={`/artifact-${idx + 1}.avif`} alt={post.title} fill className="object-cover" />
-                </div>
-                <div className="p-6 flex flex-col flex-1">
-                  <div className="flex items-center gap-2 mb-4">
-                    <div className="w-6 h-6 rounded-full bg-blue-500 overflow-hidden relative">
-                       <Image src="/profile-mini.avif" alt="Author" fill className="object-cover" />
+              <Link key={idx} href={`/huella-academica/artifact/${post.slug}`}>
+                <div className="bg-white group cursor-pointer overflow-hidden flex flex-col h-full hover:shadow-xl transition-shadow duration-300">
+                  {post.img && (
+                    <div className="relative h-48 w-full bg-slate-100 overflow-hidden">
+                      <Image src={post.img} alt={post.title} fill className="object-cover group-hover:scale-105 transition-transform duration-500" />
                     </div>
-                    <span className="text-[10px] text-slate-500 font-medium">Daniel Soto</span>
-                  </div>
-                  <h3 className="text-slate-900 font-bold text-sm leading-snug mb-3 group-hover:text-orange-600 transition-colors">
-                    {post.title}
-                  </h3>
-                  <p className="text-slate-600 text-[11px] leading-relaxed mb-6 line-clamp-3">
-                    {post.desc}
-                  </p>
-                  <div className="mt-auto pt-4 border-t border-black-100 flex justify-between items-center text-slate-400 text-[15px]">
-                    <div className="flex gap-3">
-                      <span>👁 {post.stats.views}</span>
-                      <span>💬 {post.stats.comments}</span>
+                  )}
+                  <div className="p-6 flex flex-col flex-1">
+                    <div className="flex items-center gap-2 mb-4">
+                      <div className="w-6 h-6 rounded-full bg-blue-500 overflow-hidden relative">
+                         <Image src="/profile-mini.avif" alt="Author" fill className="object-cover" />
+                      </div>
+                      <span className="text-[10px] text-slate-500 font-medium">Daniel Soto</span>
                     </div>
-                    <span className="text-red-500">❤️</span>
+                    <h3 className="text-slate-900 font-bold text-sm leading-snug mb-3 group-hover:text-orange-600 transition-colors">
+                      {post.title}
+                    </h3>
+                    <p className="text-slate-600 text-[11px] leading-relaxed mb-6 line-clamp-3">
+                      {post.desc}
+                    </p>
+                    <div className="mt-auto pt-4 border-t border-black-100 flex justify-between items-center text-slate-400 text-[15px]">
+                      <div className="flex gap-3">
+                        <span>👁 {post.stats.views}</span>
+                        <span>💬 {post.stats.comments}</span>
+                      </div>
+                      <span className="text-red-500">❤️</span>
+                    </div>
                   </div>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </section>

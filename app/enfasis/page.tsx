@@ -65,7 +65,7 @@ export default function Enfasis() {
         {/* 1. Hero Section */}
         <section className="pt-8 md:pt-12 pb-6 px-4">
           <div className="max-w-7xl mx-auto">
-            <div className="relative h-[250px] md:h-[200px] w-full flex items-center justify-center overflow-hidden shadow-2xl">
+            <div className="relative h-[250px] md:h-[240px] w-full flex items-center justify-center overflow-hidden shadow-2xl">
               <Image 
                 src="/academic-hero.avif" 
                 alt="Enfasis de Proyecto Académico Background"  fill  priority className="object-cover"
@@ -144,7 +144,7 @@ export default function Enfasis() {
               A través de ellas, exploro cómo la iglesia puede desempeñar un papel crucial en el acompañamiento y apoyo a las comunidades vulnerables en la actualidad, 
               particularmente enfocado en los migrantes y refugiados.
             </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-16">
+            <div className="grid grid-cols-1 sm:grid-cols-4 lg:grid-cols-4 gap-8 mt-16">
               {pdfArtifacts.map((pdf, idx) => (
                 <div key={idx} className="flex flex-col items-center text-center group">
                   <h3 className="text-sm font-bold mb-6 h-12 flex items-center justify-center text-slate-200">
