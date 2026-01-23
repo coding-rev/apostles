@@ -1,9 +1,14 @@
+"use client"
+
 import Header from "@/components/header"
 import Footer from "@/components/footer"
 import Image from "next/image"
 import Link from "next/link"
+import { useState } from "react"
 
 export default function HuellaAcademica() {
+  const [hoveredCard1, setHoveredCard1] = useState<number | null>(null)
+  const [hoveredCard2, setHoveredCard2] = useState<number | null>(null)
   return (
     <div className="bg-[#0f172a] text-white min-h-screen flex flex-col font-sans selection:bg-orange-500/30">
       <Header />
@@ -61,14 +66,32 @@ export default function HuellaAcademica() {
                 text: "Este 6 de Mayo del 2025 estaré compartiendo un breve sermón en el Community Worship Service de McCormick." 
               }
             ].map((item, idx) => (
-              <div key={idx} className="relative group cursor-pointer overflow-hidden border-r border-white/10 min-h-[400px] md:min-h-0">
+              <div 
+                key={idx} 
+                className="relative group cursor-pointer overflow-hidden border-r border-white/10 min-h-[400px] md:min-h-0 transition-all duration-500"
+                onMouseEnter={() => setHoveredCard1(idx)}
+                onMouseLeave={() => setHoveredCard1(null)}
+                onTouchStart={() => setHoveredCard1(idx)}
+                onTouchEnd={() => setHoveredCard1(null)}
+              >
                 {/* Background Image */}
-                <Image src={item.img} alt={item.title} fill className="object-cover transition-opacity duration-500 group-hover:opacity-0" />
-                <div className="absolute inset-0 bg-black/40 z-10 group-hover:opacity-0 transition-opacity duration-500" />
+                <Image 
+                  src={item.img} 
+                  alt={item.title} 
+                  fill 
+                  className={`object-cover transition-opacity duration-500 ${
+                    hoveredCard1 === idx || hoveredCard1 === null ? "group-hover:opacity-0" : ""
+                  }`}
+                />
+                <div className={`absolute inset-0 bg-black/40 z-10 transition-opacity duration-500 ${hoveredCard1 === idx ? "opacity-0" : "group-hover:opacity-0"}`} />
                 
                 {/* Hover State: Orange BG + Text */}
-                <div className="absolute inset-0 bg-orange-600 z-20 opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-center p-10 text-center">
-                  <p className="text-white text-sm leading-relaxed mb-6 translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                <div className={`absolute inset-0 z-20 transition-all duration-500 flex flex-col justify-center p-10 text-center ${
+                  hoveredCard1 === idx ? "bg-orange-600 opacity-100" : "bg-orange-600 opacity-0 group-hover:opacity-100"
+                }`}>
+                  <p className={`text-white text-sm leading-relaxed mb-6 transition-transform duration-500 ${
+                    hoveredCard1 === idx ? "translate-y-0" : "translate-y-4 group-hover:translate-y-0"
+                  }`}>
                     {item.text}
                   </p>
                   <h3 className="text-3xl font-serif italic text-white leading-tight whitespace-pre-line">
@@ -77,7 +100,7 @@ export default function HuellaAcademica() {
                 </div>
 
                 {/* Initial Title (Visible when not hovered) */}
-                <div className="absolute bottom-12 left-0 right-0 text-center z-15 group-hover:opacity-0 transition-opacity duration-300">
+                <div className={`absolute bottom-12 left-0 right-0 text-center z-15 transition-opacity duration-300 ${hoveredCard1 === idx ? "opacity-0" : "group-hover:opacity-0"}`}>
                   <h3 className="text-3xl font-serif italic text-white leading-tight whitespace-pre-line">
                     {item.title}
                   </h3>
@@ -106,14 +129,32 @@ export default function HuellaAcademica() {
               { title: "PIF", img: "/pif.avif", text: "Proyecto de integración sobre la práctica de la fe y el ministerio." },
               { title: "Teología e Historia II", img: "/history-ii.avif", text: "Exploración de los movimientos eclesiásticos a través de los siglos." }
             ].map((item, idx) => (
-              <div key={idx} className="relative group overflow-hidden cursor-pointer h-[500px] md:h-full">
+              <div 
+                key={idx} 
+                className="relative group overflow-hidden cursor-pointer h-[500px] md:h-full transition-all duration-500"
+                onMouseEnter={() => setHoveredCard2(idx)}
+                onMouseLeave={() => setHoveredCard2(null)}
+                onTouchStart={() => setHoveredCard2(idx)}
+                onTouchEnd={() => setHoveredCard2(null)}
+              >
                 {/* Background Image */}
-                <Image src={item.img} alt={item.title} fill className="object-cover transition-all duration-700 group-hover:scale-110 group-hover:opacity-0" />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent z-10 group-hover:opacity-0 transition-opacity duration-500" />
+                <Image 
+                  src={item.img} 
+                  alt={item.title} 
+                  fill 
+                  className={`object-cover transition-all duration-700 group-hover:scale-110 ${
+                    hoveredCard2 === idx || hoveredCard2 === null ? "group-hover:opacity-0" : ""
+                  }`}
+                />
+                <div className={`absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent z-10 transition-opacity duration-500 ${hoveredCard2 === idx ? "opacity-0" : "group-hover:opacity-0"}`} />
                 
                 {/* Hover State: Orange BG + Text */}
-                <div className="absolute inset-0 bg-orange-600 z-20 opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-center p-8 text-center">
-                  <p className="text-white text-sm mb-6 translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                <div className={`absolute inset-0 z-20 transition-all duration-500 flex flex-col justify-center p-8 text-center ${
+                  hoveredCard2 === idx ? "bg-orange-600 opacity-100" : "bg-orange-600 opacity-0 group-hover:opacity-100"
+                }`}>
+                  <p className={`text-white text-sm mb-6 transition-transform duration-500 ${
+                    hoveredCard2 === idx ? "translate-y-0" : "translate-y-4 group-hover:translate-y-0"
+                  }`}>
                     {item.text}
                   </p>
                   <h3 className="text-2xl font-serif italic text-white leading-tight underline decoration-white/30 underline-offset-8">
@@ -122,7 +163,7 @@ export default function HuellaAcademica() {
                 </div>
 
                 {/* Initial Title */}
-                <div className="absolute bottom-12 left-6 right-6 z-15 group-hover:opacity-0 transition-opacity duration-300 text-center">
+                <div className={`absolute bottom-12 left-6 right-6 z-15 transition-opacity duration-300 text-center ${hoveredCard2 === idx ? "opacity-0" : "group-hover:opacity-0"}`}>
                   <h3 className="text-2xl font-serif italic text-white leading-tight underline decoration-white/30 underline-offset-8">
                     {item.title}
                   </h3>

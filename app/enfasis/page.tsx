@@ -1,9 +1,13 @@
+"use client"
+
 import Header from "@/components/header"
 import Footer from "@/components/footer"
 import Image from "next/image"
 import Link from "next/link"
+import { useState } from "react"
 
 export default function Enfasis() {
+  const [hoveredCard, setHoveredCard] = useState<number | null>(null)
   // Update these paths to match the files in your /public folder
   const pdfArtifacts = [
     { 
