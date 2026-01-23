@@ -7,6 +7,7 @@ import { useState } from "react"
 
 export default function Home() {
   const [hoveredCard, setHoveredCard] = useState<"bio" | "vision" | "mission" | null>(null)
+  const [selectedCard, setSelectedCard] = useState<"bio" | "vision" | "mission" | null>(null)
 
   const bioText =
     "Estas son las comunidades con las que comparto una visión, una misión y una vocación en común. Sirvo y reflexiono en/con ellas. Recibido de ellas retroalimentación y colaboración."
@@ -68,24 +69,23 @@ export default function Home() {
               className={`relative h-[300px] md:h-[580px] rounded overflow-hidden group cursor-pointer transition-all duration-500`}
               onMouseEnter={() => setHoveredCard("bio")}
               onMouseLeave={() => setHoveredCard(null)}
-              onTouchStart={() => setHoveredCard("bio")}
-              onTouchEnd={() => setHoveredCard(null)}
+              onClick={() => setSelectedCard(selectedCard === "bio" ? null : "bio")}
             >
               <Image
                 src="/community-gathering-diverse-people.jpg"
                 alt="Bio"
                 fill
                 className={`object-cover opacity-30 transition-all duration-500 ${
-                  hoveredCard === "bio" || hoveredCard === null ? "group-hover:blur-0" : "blur-[2px]"
+                  (hoveredCard === "bio" || selectedCard === "bio" || hoveredCard === null) ? "group-hover:blur-0" : "blur-[2px]"
                 } scale-105 group-hover:scale-100`}
               />
 
               {/* Hover overlay */}
               <div className={`absolute inset-0 transition-colors duration-500 flex flex-col ${
-                hoveredCard === "bio" ? "bg-orange-500" : "bg-black/35 group-hover:bg-orange-500"
+                hoveredCard === "bio" || selectedCard === "bio" ? "bg-orange-500" : "bg-black/35 group-hover:bg-orange-500"
               } justify-end group-hover:justify-center p-6 md:p-8`}>
                 <p className={`text-xs md:text-sm leading-relaxed text-white transition-opacity duration-300 text-center mb-4 md:mb-6 ${
-                  hoveredCard === "bio" ? "opacity-100" : "opacity-0 group-hover:opacity-100"
+                  hoveredCard === "bio" || selectedCard === "bio" ? "opacity-100" : "opacity-0 group-hover:opacity-100"
                 }`}>
                   {bioText}
                 </p>
@@ -100,24 +100,23 @@ export default function Home() {
               className={`relative h-[300px] md:h-[580px] rounded overflow-hidden group cursor-pointer transition-all duration-500`}
               onMouseEnter={() => setHoveredCard("vision")}
               onMouseLeave={() => setHoveredCard(null)}
-              onTouchStart={() => setHoveredCard("vision")}
-              onTouchEnd={() => setHoveredCard(null)}
+              onClick={() => setSelectedCard(selectedCard === "vision" ? null : "vision")}
             >
               <Image
                 src="/people-helping-community-outreach.jpg"
                 alt="Vision"
                 fill
                 className={`object-cover opacity-30 transition-all duration-500 ${
-                  hoveredCard === "vision" || hoveredCard === null ? "group-hover:blur-0" : "blur-[2px]"
+                  (hoveredCard === "vision" || selectedCard === "vision" || hoveredCard === null) ? "group-hover:blur-0" : "blur-[2px]"
                 } scale-105 group-hover:scale-100`}
               />
 
               {/* Hover overlay */}
               <div className={`absolute inset-0 transition-colors duration-500 flex flex-col ${
-                hoveredCard === "vision" ? "bg-orange-500" : "bg-black/35 group-hover:bg-orange-500"
+                hoveredCard === "vision" || selectedCard === "vision" ? "bg-orange-500" : "bg-black/35 group-hover:bg-orange-500"
               } justify-end group-hover:justify-center p-6 md:p-8`}>
                 <p className={`text-xs md:text-sm leading-relaxed text-white transition-opacity duration-300 text-center mb-4 md:mb-6 ${
-                  hoveredCard === "vision" ? "opacity-100" : "opacity-0 group-hover:opacity-100"
+                  hoveredCard === "vision" || selectedCard === "vision" ? "opacity-100" : "opacity-0 group-hover:opacity-100"
                 }`}>
                   {vissionText}
                 </p>
@@ -132,24 +131,23 @@ export default function Home() {
               className={`relative h-[300px] md:h-[580px] rounded overflow-hidden group cursor-pointer transition-all duration-500`}
               onMouseEnter={() => setHoveredCard("mission")}
               onMouseLeave={() => setHoveredCard(null)}
-              onTouchStart={() => setHoveredCard("mission")}
-              onTouchEnd={() => setHoveredCard(null)}
+              onClick={() => setSelectedCard(selectedCard === "mission" ? null : "mission")}
             >
               <Image
                 src="/people-helping-community-outreach.jpg"
                 alt="Mission"
                 fill
                 className={`object-cover opacity-30 transition-all duration-500 ${
-                  hoveredCard === "mission" || hoveredCard === null ? "group-hover:blur-0" : "blur-[2px]"
+                  (hoveredCard === "mission" || selectedCard === "mission" || hoveredCard === null) ? "group-hover:blur-0" : "blur-[2px]"
                 } scale-105 group-hover:scale-100`}
               />
 
               {/* Hover overlay */}
               <div className={`absolute inset-0 transition-colors duration-500 flex flex-col ${
-                hoveredCard === "mission" ? "bg-orange-500" : "bg-black/35 group-hover:bg-orange-500"
+                hoveredCard === "mission" || selectedCard === "mission" ? "bg-orange-500" : "bg-black/35 group-hover:bg-orange-500"
               } justify-end group-hover:justify-center p-6 md:p-8`}>
                 <p className={`text-xs md:text-sm leading-relaxed text-white transition-opacity duration-300 text-center mb-4 md:mb-6 ${
-                  hoveredCard === "mission" ? "opacity-100" : "opacity-0 group-hover:opacity-100"
+                  hoveredCard === "mission" || selectedCard === "mission" ? "opacity-100" : "opacity-0 group-hover:opacity-100"
                 }`}>
                   {missionText}
                 </p>

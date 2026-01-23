@@ -7,6 +7,7 @@ import { useState } from "react"
 
 export default function MarcoProfessional() {
   const [hoveredCard, setHoveredCard] = useState<number | null>(null)
+  const [selectedCard, setSelectedCard] = useState<number | null>(null)
   return (
     <div className="bg-[#0f172a] text-white min-h-screen flex flex-col font-sans selection:bg-orange-500/30">
       <Header />
@@ -120,35 +121,34 @@ export default function MarcoProfessional() {
               className="relative group overflow-hidden cursor-pointer bg-slate-900 border-b md:border-b-0 md:border-r border-slate-800 last:border-0 h-[500px] md:h-full transition-all duration-500"
               onMouseEnter={() => setHoveredCard(idx)}
               onMouseLeave={() => setHoveredCard(null)}
-              onTouchStart={() => setHoveredCard(idx)}
-              onTouchEnd={() => setHoveredCard(null)}
+              onClick={() => setSelectedCard(selectedCard === idx ? null : idx)}
             >
               <Image 
                 src={item.img} 
                 alt={item.title}
                 fill 
                 className={`object-cover transition-all duration-1000 group-hover:scale-110 ${
-                  hoveredCard === idx || hoveredCard === null ? "group-hover:opacity-20" : "opacity-20"
+                  hoveredCard === idx || selectedCard === idx || hoveredCard === null ? "group-hover:opacity-20" : "opacity-20"
                 }`}
               />
               
               <div className={`absolute inset-0 z-20 p-8 md:p-12 flex flex-col transition-all duration-500 ease-out ${
-                hoveredCard === idx ? "justify-center bg-orange-600/90" : "justify-end group-hover:justify-center group-hover:bg-orange-600/90"
+                hoveredCard === idx || selectedCard === idx ? "justify-center bg-orange-600/90" : "justify-end group-hover:justify-center group-hover:bg-orange-600/90"
               }`}>
                 <div className={`transition-all duration-500 delay-100 space-y-4 text-white text-sm md:text-base leading-relaxed mb-8 ${
-                  hoveredCard === idx ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0"
+                  hoveredCard === idx || selectedCard === idx ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0"
                 }`}>
                   {item.text.map((p, pIdx) => <p key={pIdx}>{p}</p>)}
                 </div>
 
                 <h3 className={`text-2xl md:text-4xl font-serif italic text-white leading-tight whitespace-pre-line transition-all duration-500 ${
-                  hoveredCard === idx ? "text-center" : "group-hover:text-center"
+                  hoveredCard === idx || selectedCard === idx ? "text-center" : "group-hover:text-center"
                 }`}>
                   {item.title}
                 </h3>
               </div>
 
-              <div className={`absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent z-10 transition-opacity duration-500 ${hoveredCard === idx ? "opacity-0" : "group-hover:opacity-0"}`} />
+              <div className={`absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent z-10 transition-opacity duration-500 ${hoveredCard === idx || selectedCard === idx ? "opacity-0" : "group-hover:opacity-0"}`} />
             </div>
           ))}
         </section>
