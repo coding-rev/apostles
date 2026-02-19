@@ -22,7 +22,7 @@ export default function HuellaAcademica() {
             <div className="relative h-[250px] md:h-[240px] w-full flex items-center justify-center overflow-hidden shadow-2xl">
               <Image 
                 src="/academic-hero.avif" 
-                alt="Hueya Académica Background" 
+                alt="Academic Footprint Background" 
                 fill 
                 priority
                 className="object-cover"
@@ -30,7 +30,7 @@ export default function HuellaAcademica() {
               <div className="absolute inset-0 bg-black/50 z-10" />
               <div className="relative z-20 text-center">
                 <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-white">
-                  Hueya Académica
+                  Academic Footprint
                 </h1>
               </div>
             </div>
@@ -41,31 +41,31 @@ export default function HuellaAcademica() {
         <section className="py-12 px-6 max-w-8xl mx-auto">
           <div className="mb-10">
             <h2 className="text-xl uppercase tracking-[0.1em] text-white mb-4 font-semibold">
-              EXPERIENCIAS DE APRENDIZAJE MINISTERIAL
+              MINISTERIAL LEARNING EXPERIENCES
             </h2>
             <p className="text-slate-300 leading-relaxed max-w-4xl text-sm md:text-base">
-              A lo largo de mi camino vocacional, he tenido diversas experiencias que han dado forma a mi enfoque ministerial. 
-              A lo largo de mi camino vocacional, he tenido diversas experiencias que han dado forma a mi enfoque ministerial. 
-              A lo largo de mi camino vocacional, he tenido diversas experiencias que han dado forma a mi enfoque ministerial. 
+              Throughout my vocational path, I have had various experiences that have shaped my ministerial approach. 
+              Throughout my vocational path, I have had various experiences that have shaped my ministerial approach. 
+              Throughout my vocational path, I have had various experiences that have shaped my ministerial approach. 
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 h-auto md:h-[500px] gap-0 overflow-hidden shadow-2xl">
             {[
               { 
-                title: "Diacono \n Estudiantil", 
+                title: "Student \n Deacon", 
                 img: "/diacono.avif", 
-                text: "Participación activa en el liderazgo de la comunidad estudiantil, fomentando espacios de diálogo y apoyo espiritual." 
+                text: "Active participation in student community leadership, fostering spaces for dialogue and spiritual support." 
               },
               { 
-                title: "Panelista", 
+                title: "Panelist", 
                 img: "/panelista.avif", 
-                text: "Contribución en foros académicos y comunitarios sobre teología contemporánea y justicia social." 
+                text: "Contribution in academic and community forums on contemporary theology and social justice." 
               },
               { 
-                title: "Predicador", 
+                title: "Preacher", 
                 img: "/predicador.avif", 
-                text: "Este 6 de Mayo del 2025 estaré compartiendo un breve sermón en el Community Worship Service de McCormick." 
+                text: "This May 6, 2025, I will be sharing a brief sermon in McCormick's Community Worship Service." 
               }
             ].map((item, idx) => (
               <div 
@@ -115,20 +115,20 @@ export default function HuellaAcademica() {
         <section className="py-10 px-6 max-w-8xl mx-auto">
           <div className="mb-10">
             <h2 className="text-xl uppercase tracking-[0.2em] text-white mb-6 font-bold">
-              APRENDIZAJE DEL PROGRAMA DE GRADO
+              UNDERGRADUATE PROGRAM LEARNING
             </h2>
             <p>
-              Mi formación académica en McCormick ha sido esencial para mi crecimiento teológico y ministerial. A través de los cursos y proyectos realizados, he adquirido una base sólida que me ha permitido profundizar en mi vocación y en el servicio a las comunidades que atiendo. 
-              A continuación, comparto algunos de los artefactos de aprendizaje que evidencian este proceso.
+              My academic training at McCormick has been essential for my theological and ministerial growth. Through the courses and projects completed, I have acquired a solid foundation that has allowed me to deepen my vocation and service to the communities I serve. 
+              Below, I share some of the learning artifacts that evidence this process.
             </p>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 h-auto md:h-[700px]">
             {[
-              { title: "Lectura de la Biblia en Perspectiva Cultural", img: "/bible-study.avif", text: "Análisis hermenéutico desde contextos sociales específicos." },
-              { title: "Teología a la Latinx", img: "/latinx-theology.avif", text: "Estudio de las voces teológicas en el contexto hispano/latino." },
-              { title: "PIF", img: "/pif.avif", text: "Proyecto de integración sobre la práctica de la fe y el ministerio." },
-              { title: "Teología e Historia II", img: "/history-ii.avif", text: "Exploración de los movimientos eclesiásticos a través de los siglos." }
+              { title: "Reading the Bible from a Cultural Perspective", img: "/bible-study.avif", text: "Hermeneutical analysis from specific social contexts." },
+              { title: "Latinx Theology", img: "/latinx-theology.avif", text: "Study of theological voices in the Hispanic/Latin context." },
+              { title: "PIF", img: "/pif.avif", text: "Integration project on faith practice and ministry." },
+              { title: "Theology and History II", img: "/history-ii.avif", text: "Exploration of ecclesiastical movements throughout the centuries." }
             ].map((item, idx) => (
               <div 
                 key={idx} 
@@ -186,27 +186,27 @@ export default function HuellaAcademica() {
               {
                 slug: "como-estudiar-la-biblia",
                 img : "/artifact-1.avif",
-                title: "Ensayo sobre 'Como estudiar la Biblia' de Alicia Vargas - (LBPC)",
-                desc: "Ante la extrema socialización de la Biblia, por la que se ha deshumanizado su mensaje y se ha...",
+                title: "Essay on 'How to Study the Bible' by Alicia Vargas - (LBPC)",
+                desc: "Given the extreme socialization of the Bible, by which its message has been dehumanized and...",
                 stats: { views: 5, comments: 0 }
               },
               {
                 slug: "teologia-latinx",
                 img : "/artifact-2.avif",
-                title: "Importancia de la Teología Latinxs (TALL)",
-                desc: "En el marco de nuestros estudios sobre la teología latinx, hemos estudiado las migraciones hacia los...",
+                title: "Importance of Latinx Theology (TALL)",
+                desc: "In the framework of our studies on Latinx theology, we have studied migrations towards...",
                 stats: { views: 7, comments: 0 }
               },
               {
                 slug: "un-partido-de-barrio",
-                title: "'Un Partido de Barrio' - Declaración Vocacional Revisada (PIF)",
-                desc: "Conocer distintas visiones acerca de lo que la Biblia, la vocación, el bautismo y la eucaristía tienen para...",
+                title: "'A Neighborhood Party' - Revised Vocational Declaration (PIF)",
+                desc: "Knowing different visions about what the Bible, vocation, baptism and Eucharist have for...",
                 stats: { views: 7, comments: 0 }
               },
               {
                 slug: "espiritu-libertador",
-                title: "Reseña de \"El Espíritu Libertador\" de Eldin Villafañe - (TAHII)",
-                desc: "INTRODUCCIÓN En el marco de nuestros estudios sobre la historia del cristianismo y el desarrollo de su...",
+                title: "Review of \"The Liberating Spirit\" by Eldin Villafañe - (TAHII)",
+                desc: "INTRODUCTION In the framework of our studies on the history of Christianity and its development...",
                 stats: { views: 5, comments: 0 }
               }
             ].map((post, idx) => (

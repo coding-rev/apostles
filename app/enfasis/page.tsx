@@ -30,31 +30,31 @@ export default function Enfasis() {
 
   const photoLinks = [
     { 
-      label: "¿Cómo la iglesia puede involucrarse?", 
+      label: "How can the church get involved?", 
       img: "/images/church-1.avif", 
       url: "https://example.com/resource-1",
       size: "h-85"
     },
     { 
-      label: "¿Conoces tus derechos como migrante?", 
+      label: "Do you know your rights as a migrant?", 
       img: "/images/rights-1.avif", 
       url: "/blog/derechos-migrante",
       size: "h-68"
     },
     { 
-      label: "¿Como abrir tu casa?", 
+      label: "How to open your home?", 
       img: "/images/hospitality-1.avif", 
       url: "https://example.com/hospitality-guide",
       size: "h-58"
     },
     { 
-      label: "¿Quieres ser voluntaria/o?", 
+      label: "Do you want to be a volunteer?", 
       img: "/images/volunteer-1.avif", 
       url: "/contact",
       size: "h-58"
     },
     { 
-      label: "¡Nuestras historias importan!", 
+      label: "Our stories matter!", 
       img: "/images/stories-1.avif", 
       url: "/portfolio/stories",
       size: "h-56"
@@ -72,11 +72,11 @@ export default function Enfasis() {
             <div className="relative h-[250px] md:h-[240px] w-full flex items-center justify-center overflow-hidden shadow-2xl">
               <Image 
                 src="/academic-hero.avif" 
-                alt="Enfasis de Proyecto Académico Background"  fill  priority className="object-cover"
+                alt="Academic Project Emphasis Background"  fill  priority className="object-cover"
               />
               <div className="relative z-20 text-center">
                 <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-white italic font-serif">
-                  Enfasis de Proyecto Académico
+                  Academic Project Emphasis
                 </h1>
               </div>
             </div>
@@ -89,26 +89,26 @@ export default function Enfasis() {
             {/* Left Content Column */}
             <div className="space-y-8">
               <h2 className="text-4xl md:text-6xl font-bold leading-tight">
-                Ministerio a los <br /> Recien Llegados
+                Ministry to the <br /> Newly Arrived
               </h2>
               <div className="space-y-6 text-slate-300 leading-relaxed text-sm md:text-base">
                 <p>
-                  Mi proyecto final se centra en el ministerio a los recién llegados. 
-                  Este trabajo refleja los resultados de aprendizaje adquiridos...
-                  Mi proyecto final se centra en el ministerio a los recién llegados. 
-                  Este trabajo refleja los resultados de aprendizaje adquiridos...
-                  Mi proyecto final se centra en el ministerio a los recién llegados. 
-                  Este trabajo refleja los resultados de aprendizaje adquiridos...
-                  Mi proyecto final se centra en el ministerio a los recién llegados. 
-                  Este trabajo refleja los resultados de aprendizaje adquiridos...
+                  My final project focuses on ministry to the newly arrived. 
+                  This work reflects the learning outcomes acquired...
+                  My final project focuses on ministry to the newly arrived. 
+                  This work reflects the learning outcomes acquired...
+                  My final project focuses on ministry to the newly arrived. 
+                  This work reflects the learning outcomes acquired...
+                  My final project focuses on ministry to the newly arrived. 
+                  This work reflects the learning outcomes acquired...
                 </p>
                 <p className="italic text-slate-400">
-                  Haz clic en las imágenes a la derecha para explorar los recursos y guías de participación.
-                  Haz clic en las imágenes a la derecha para explorar los recursos y guías de participación.
-                  Haz clic en las imágenes a la derecha para explorar los recursos y guías de participación.
-                  Haz clic en las imágenes a la derecha para explorar los recursos y guías de participación.
-                  Haz clic en las imágenes a la derecha para explorar los recursos y guías de participación.
-                  Haz clic en las imágenes a la derecha para explorar los recursos y guías de participación.
+                  Click on the images to the right to explore resources and participation guides.
+                  Click on the images to the right to explore resources and participation guides.
+                  Click on the images to the right to explore resources and participation guides.
+                  Click on the images to the right to explore resources and participation guides.
+                  Click on the images to the right to explore resources and participation guides.
+                  Click on the images to the right to explore resources and participation guides.
                 </p>
               </div>
             </div>
@@ -142,11 +142,11 @@ export default function Enfasis() {
         {/* 3. Reflexiones sobre Migracion Section */}
         <section className="py-10 px-6">
           <div className="max-w-7xl mx-auto">
-            <h2 className="text-4xl md:text-6xl font-bold mb-8 italic font-serif">Rflexiones sobre Migracion y Ministerio</h2>
+            <h2 className="text-4xl md:text-6xl font-bold mb-8 italic font-serif">Reflections on Migration and Ministry</h2>
             <p>
-              Las siguientes reflexiones abordan temas de liderazgo, justicia social y ministerio, con un enfoque particular en las comunidades latinas y migrantes. 
-              A través de ellas, exploro cómo la iglesia puede desempeñar un papel crucial en el acompañamiento y apoyo a las comunidades vulnerables en la actualidad, 
-              particularmente enfocado en los migrantes y refugiados.
+              The following reflections address themes of leadership, social justice, and ministry, with a particular focus on Latin and migrant communities. 
+              Through them, I explore how the church can play a crucial role in accompanying and supporting vulnerable communities today, 
+              particularly focused on migrants and refugees.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-4 lg:grid-cols-4 gap-8 mt-16">
               {pdfArtifacts.map((pdf, idx) => (

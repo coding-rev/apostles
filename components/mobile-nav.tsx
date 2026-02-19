@@ -12,9 +12,9 @@ export default function MobileNav() {
   const navItems = [
     { href: "/", label: "Home" },
     { href: "/about", label: "About Me" },
-    { href: "/marco-professional", label: "Marco Professional" },
-    { href: "/huella-academica", label: "Huella Academica" },
-    { href: "/enfasis", label: "Enfasis" },
+    { href: "/marco-professional", label: "Professional Framework" },
+    { href: "/huella-academica", label: "Academic Footprint" },
+    { href: "/enfasis", label: "Academic Emphasis" },
   ]
 
   return (

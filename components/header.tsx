@@ -11,8 +11,8 @@ export default function Header() {
     { href: "/", label: "Home" },
     { href: "/about", label: "About Me" },
     { href: "/marco-professional", label: "Professional Framework" },
-    { href: "/huella-academica", label: "Huella Academica" },
-    { href: "/enfasis", label: "Enfasis" },
+    { href: "/huella-academica", label: "Academic Footprint" },
+    { href: "/enfasis", label: "Academic Emphasis" },
   ]
 
   return (

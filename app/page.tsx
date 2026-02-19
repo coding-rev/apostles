@@ -10,12 +10,12 @@ export default function Home() {
   const [selectedCard, setSelectedCard] = useState<"bio" | "vision" | "mission" | null>(null)
 
   const bioText =
-    "Estas son las comunidades con las que comparto una visión, una misión y una vocación en común. Sirvo y reflexiono en/con ellas. Recibido de ellas retroalimentación y colaboración."
+    "These are the communities with which I share a common vision, mission, and vocation. I serve and reflect with them. I receive feedback and collaboration from them."
 
   const vissionText =
-    "comunidad latina. Mi objetivo es crear un futuro en el que estas comunidades encuentren igualdad de oportunidades y afronten sus desafíos con esperanza y dignidad."
+    "Vision for the Latin community. My goal is to create a future where these communities find equal opportunities and face their challenges with hope and dignity."
   const missionText =
-    "comunidad latina. Mi objetivo es crear un futuro en el que estas comunidades encuentren igualdad de oportunidades y afronten sus desafíos con esperanza y dignidad."
+    "Mission for the Latin community. My goal is to create a future where these communities find equal opportunities and face their challenges with hope and dignity."
 
   return (
     <div className="bg-gradient-to-r from-[#0e1a28] to-[#0b1622] text-white min-h-screen flex flex-col">
@@ -40,7 +40,7 @@ export default function Home() {
             {/* Text – left, overlapping image */}
             <div className="relative z-20 max-w-xl pt-0 md:pt-28">
               <p className="text-slate-300 text-xs md:text-sm mb-4 md:mb-6">
-                Religion and Ethics Educator | Master of Arts in Ministry (MAM)
+                Religion and Ethics Educator | Master of  Master of Divinity in Ministry (MAM)
               </p>
               <h1 className="text-3xl md:text-6xl font-serif font-light leading-tight text-white">
                 Owusu JuniorRobert
@@ -166,12 +166,11 @@ export default function Home() {
           {/* Left intro */}
           <div className="col-span-1">
             <h2 className="text-3xl md:text-5xl font-serif font-light leading-tight mb-6 md:mb-8">
-              Comunidades<br />de Practica
+              Communities<br />of Practice
             </h2>
             <p className="text-slate-300 text-xs md:text-sm leading-relaxed max-w-xs">
-              Estas son las comunidades con las que comparto una visión, una misión y
-              una vocación en común. Sirvo y reflexiono en/con ellas. Recibo de ellas
-              retroalimentación y colaboración.
+              These are the communities with which I share a common vision, mission, and
+              vocation. I serve and reflect with them. I receive feedback and collaboration from them.
             </p>
           </div>
 
@@ -182,9 +181,8 @@ export default function Home() {
               />
             </div>
             <p className="text-slate-300 text-xs md:text-sm leading-relaxed">
-              Aquí es donde me he congregado desde el 2017. En esta comunidad de
-              servicio en los departamentos de Media, Misiones, Educación y
-              Predicación.
+              This is where I have congregated since 2017. In this community of
+              service in the departments of Media, Missions, Education, and Preaching.
             </p>
           </div>
 
@@ -195,9 +193,8 @@ export default function Home() {
               />
             </div>
             <p className="text-slate-300 text-xs md:text-sm leading-relaxed">
-              Aquí es donde trabajo a tiempo completo desde el 2020 como Lead Educator
-              en La Jornada Program, dedicado a servir a Niños Extranjeros no
-              acompañados.
+              This is where I have worked full-time since 2020 as Lead Educator
+              in the La Jornada Program, dedicated to serving Unaccompanied Foreign Children.
             </p>
           </div>
 
@@ -208,9 +205,9 @@ export default function Home() {
               />
             </div>
             <p className="text-slate-300 text-xs md:text-sm leading-relaxed">
-              Aquí es donde hago mi pasantía desde el 2024 como Coordinador de Nuevas
-              Alianzas, dedicado a conectar Iglesias y recién llegados con nuestros
-              servicios.
+              This is where I have been doing my internship since 2024 as Coordinator of New
+              Alliances, dedicated to connecting Churches and newcomers with our
+              services.
             </p>
           </div>
         </div>

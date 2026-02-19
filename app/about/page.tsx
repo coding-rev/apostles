@@ -23,7 +23,7 @@ export default function About() {
               />
               {/* Hero Text */}
               <div className="relative z-20 text-center">
-                <h1 className="text-3xl md:text-5xl lg:text-7xl font-bold tracking-tight text-blue-800">
+                <h1 className="text-3xl md:text-5xl lg:text-7xl font-bold tracking-tight text-slate-600">
                   My Journey: From Theology to Vocational Calling
                 </h1>
               </div>
@@ -38,16 +38,14 @@ export default function About() {
             {/* Left Column */}
             <div className="text-right font-bold space-y-6">
               <p>
-                Mi tiempo en McCormick ha sido transformador, impactando profundamente mi bienestar, 
-                enfoque ministerial y la importancia de construir comunidad.
-                Mi tiempo en McCormick ha sido transformador, impactando profundamente mi bienestar, 
-                enfoque ministerial y la importancia de construir comunidad.
+                My time at McCormick has been transformative, deeply impacting my well-being, 
+                ministerial focus, and the importance of building community.
+                My time at McCormick has been transformative, deeply impacting my well-being, 
+                ministerial focus, and the importance of building community.
               </p>
               <p>
-                Mi ministerio evolucionó hacia el trabajo social y la abogacía por la comunidad 
-                migrante y refugiada.
-                Mi ministerio evolucionó hacia el trabajo social y la abogacía por la comunidad 
-                migrante y refugiada.
+                My ministry evolved towards social work and advocacy for the migrant and refugee community.
+                My ministry evolved towards social work and advocacy for the migrant and refugee community.
               </p>
             </div>
 
@@ -67,16 +65,14 @@ export default function About() {
             {/* Right Column */}
             <div className="text-left space-y-6">
               <p className="font-bold text-white italic">
-                IKIGAI es un concepto japonés que describe la intersección de cuatro elementos clave: 
-                lo que amas, lo que el mundo necesita, lo que puedes obtener y lo que se te da bien.
-                IKIGAI es un concepto japonés que describe la intersección de cuatro elementos clave: 
-                lo que amas, lo que el mundo necesita, lo que puedes obtener y lo que se te da bien.
+                IKIGAI is a Japanese concept that describes the intersection of four key elements: what you love, 
+                what the world needs, what you can obtain, and what you are good at.
               </p>
               <p>
-                Mi misión es servir a las comunidades migrantes y latinas, brindándoles apoyo 
-                espiritual y emocional, defendiendo sus derechos con compasión.
-                Mi misión es servir a las comunidades migrantes y latinas, brindándoles apoyo 
-                espiritual y emocional, defendiendo sus derechos con compasión.
+                My mission is to serve migrant and Latin communities, providing them with spiritual 
+                and emotional support, defending their rights with compassion.
+                My mission is to serve migrant and Latin communities, providing them with spiritual 
+                and emotional support, defending their rights with compassion.
               </p>
             </div>
           </div>
@@ -116,12 +112,12 @@ export default function About() {
 
                 <div className="text-slate-400 text-sm">
                   <p>
-                    <span className="text-white font-bold">En la predicación</span>, mis
-                    estudios teológicos me han ayudado a mejorar mi enfoque, permitiéndome
-                    abordar temas contemporáneos de manera responsable.
-                    <span className="text-white font-bold">En la predicación</span>, mis
-                    estudios teológicos me han ayudado a mejorar mi enfoque, permitiéndome
-                    abordar temas contemporáneos de manera responsable.
+                    <span className="text-white font-bold">In preaching</span>, my
+                    theological studies have helped me improve my approach, allowing me
+                    to address contemporary topics responsibly.
+                    <span className="text-white font-bold">In preaching</span>, my
+                    theological studies have helped me improve my approach, allowing me
+                    to address contemporary topics responsibly.
                   </p>
                 </div>
               </div>
@@ -129,7 +125,7 @@ export default function About() {
               {/* Row 2: Misiones (IMAGES – unchanged) */}
               <div className="grid md:grid-cols-4 gap-6 items-center">
                 <div className="md:col-span-3 grid grid-cols-3 gap-4">
-                  {["/man.avif", "/family.avif", "/man.avif"].map(
+                  {["/preaching-pictures/church 22.jpeg", "/preaching-pictures/church 3.jpeg", "/preaching-pictures/church 4.jpeg"].map(
                     (src, i) => (
                       <div
                         key={i}
@@ -144,15 +140,12 @@ export default function About() {
 
                 <div className="text-slate-400 text-sm">
                   <p>
-                    Mi experiencia en <span className="text-white font-bold">misiones</span>{" "}
-                    ha sido crucial en mi desarrollo vocacional. Trabajé en Guatemala,
-                    Honduras e India.
-                    Mi experiencia en <span className="text-white font-bold">misiones</span>{" "}
-                    ha sido crucial en mi desarrollo vocacional. Trabajé en Guatemala,
-                    Honduras e India.
-                    Mi experiencia en <span className="text-white font-bold">misiones</span>{" "}
-                    ha sido crucial en mi desarrollo vocacional. Trabajé en Guatemala,
-                    Honduras e India.
+                    My experience in <span className="text-white font-bold">missions</span>{" "}
+                    has been crucial in my vocational development. I have worked in Guatemala,
+                    Honduras and India.
+                    My experience in <span className="text-white font-bold">missions</span>{" "}
+                    has been crucial in my vocational development. I have worked in Ghana,
+                    uk and kumasi-Ghana.
                   </p>
                 </div>
               </div>
@@ -182,11 +175,9 @@ export default function About() {
 
                 <div className="text-slate-400 text-md">
                   <p>
-                    La <span className="text-white font-bold">música</span> ha sido otra
-                    forma en que he respondido a mi vocación. Bajo el nombre artístico de
-                    La <span className="text-white font-bold">música</span> ha sido otra
-                    forma en que he respondido a mi vocación. Bajo el nombre artístico de
-                    MC ZBL, he creado canciones como <em>Pura Gracia</em>.
+                    <span className="text-white font-bold">Music</span> has been another
+                    way I have responded to my vocation. Under the stage name
+                    MC ZBL, I have created songs like <em>Pure Grace</em>.
                   </p>
                 </div>
               </div>
