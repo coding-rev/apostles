@@ -18,8 +18,8 @@ export default function MarcoProfessional() {
           <div className="max-w-7xl mx-auto">
             <div className="relative h-[250px] md:h-[240px] w-full flex items-center justify-center overflow-hidden rounded-sm shadow-2xl">
               <Image 
-                src="/hero-marco.avif" 
-                alt="Marco Profesional Background" 
+                src="/preaching-pictures/com 1.jpeg" 
+                alt="Profesional Framework Background" 
                 fill 
                 priority
                 className="object-cover"
@@ -27,7 +27,7 @@ export default function MarcoProfessional() {
               <div className="absolute inset-0 bg-black/50 z-10" />
               <div className="relative z-20 text-center px-4">
                 <h1 className="text-4xl md:text-7xl font-bold tracking-tight text-white">
-                  Marco Profesional
+                  Professional Framework
                 </h1>
               </div>
             </div>
@@ -38,10 +38,11 @@ export default function MarcoProfessional() {
         <section className="py-12 md:py-24 px-6 max-w-7xl mx-auto">
           <div className="grid md:grid-cols-2 gap-8 md:gap-16 items-center">
             <div className="space-y-6 order-2 md:order-1">
-              <h2 className="text-3xl md:text-5xl font-semibold">Formación Intelectual</h2>
+              <h2 className="text-3xl md:text-5xl font-semibold">Intellectual Formation</h2>
               <p className="text-slate-300 leading-relaxed text-base md:text-lg">
-                Mi camino académico comenzó con un firme interés en la teología, 
-                motivado por mi vivencia personal en la iglesia. A los 15 años, inicié mi...
+                Robert Owusu Junior is a dedicated minister, serving his world through youth organizing and prayer ministry. 
+                He is currently pursuing a Master of Divinity degree at McCormick Theological Seminary, where he is set to graduate in May 2026. 
+                His diverse educational background includes a Bachelor of Arts in Psychology and the Study of Religions from the University of Ghan...
               </p>
               <button className="group text-slate-400 hover:text-blue-700 transition-colors text-sm uppercase tracking-widest flex items-center gap-2">
                 <span className="underline decoration-slate-600 group-hover:decoration-blue-700 transition-all">Show More</span>
@@ -49,7 +50,7 @@ export default function MarcoProfessional() {
             </div>
             <div className="relative h-[300px] md:h-[450px] rounded-sm overflow-hidden shadow-2xl order-1 md:order-2">
               <Image 
-                src="/intellectual-education.avif" 
+                src="/preaching-pictures/p1.png" 
                 alt="Formacion Intelectual"
                 fill
                 className="object-cover hover:scale-105 transition-transform duration-700"
@@ -63,17 +64,20 @@ export default function MarcoProfessional() {
           <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-8 md:gap-16 items-center">
             <div className="relative h-[300px] md:h-[450px] rounded-sm overflow-hidden shadow-2xl">
               <Image 
-                src="/vocational-formation.avif" 
-                alt="Formacion Vocacional"
+                src="/preaching-pictures/church 14.jpeg" 
+                alt="Vocacional Formation"
                 fill
                 className="object-cover hover:scale-105 transition-transform duration-700"
               />
             </div>
             <div className="space-y-6">
-              <h2 className="text-3xl md:text-5xl font-semibold">Formación Vocacional</h2>
+              <h2 className="text-3xl md:text-5xl font-semibold">Vocational Training</h2>
               <p className="text-slate-300 leading-relaxed text-base md:text-lg">
-                Mi camino vocacional ha sido profundamente influenciado por mi entorno familiar 
-                y mi fe cristiana. Desde joven, fui testigo del ministerio...
+                Growing up in a deprived village in Ghana, Robert was inspired by his devout mother, Kate, to pursue a life of faith and service. 
+                His early experiences shaped his commitment to empower the youth in his community and beyond. Before relocating to Chicago, 
+                he played significant roles in various ministries under the Ghana Baptist Convention, including serving as a pastor at Solid Rock Baptist Church (Dunkwa-Kyekyewere), 
+                President of the National Union of Baptist Students (NUBS-LEGON, 2013), founder of the Spiritlife Gospel Movement (Nkoransa-Kumasi), and of several youth-oriented missions and prayer groups. 
+                Robert currently serves God’s people and is one of the ministers at Liberty Baptist Church of Chicago under the leadership and mentorship of Rev Andrew Hunt Jr. Robert .....
               </p>
               <button className="group text-slate-400 hover:text-blue-700 transition-colors text-sm uppercase tracking-widest flex items-center gap-2">
                 <span className="underline decoration-slate-800 group-hover:decoration-blue-700 transition-all">Show More</span>
@@ -86,13 +90,13 @@ export default function MarcoProfessional() {
         <section className="relative h-[200px] w-full overflow-hidden flex items-center justify-center">
           <Image 
             src="/books-banner.avif" 
-            alt="Historial Educativo"
+            alt="Educational history banner"
             fill
             className="object-cover opacity-40 scale-110"
           />
           <div className="absolute inset-0 bg-slate-900/60" />
           <h2 className="relative z-10 text-3xl md:text-5xl font-serif text-white italic tracking-wide px-4 text-center">
-            Historial Educativo
+            Educational History
           </h2>
         </section>
 
@@ -101,24 +105,24 @@ export default function MarcoProfessional() {
           
           {[
             {
-              title: "Pasantía y \n Credenciales",
-              img: "/internship.avif",
-              text: ["Experiencia práctica en el campo de la abogacía y servicios sociales.", "He colaborado con organizaciones dedicadas al apoyo de inmigrantes.", "Mis credenciales reflejan un compromiso con la ética profesional."]
+              title: "Internships and \n Practices",
+              img: "/preaching-pictures/church 15.jpeg",
+              text: ["Before relocating to Chicago, he played significant roles in various ministries under the Ghana Baptist Convention.", "He served as a pastor at Solid Rock Baptist Church (Dunkwa-Kyekyewere), President of the National Union of Baptist Students (NUBS-LEGON, 2013), and founder of the Spiritlife Gospel Movement (Nkoransa-Kumasi).", "He also established several youth-oriented missions and prayer groups.", "Robert currently serves God’s people and is one of the ministers at Liberty Baptist Church of Chicago under the leadership and mentorship of Rev Andrew Hunt Jr."]
             },
             {
-              title: "Aspectos \n destacados de \n pregrado",
-              img: "/undergrad.avif",
-              text: ["Fundamentos sólidos en humanidades y estudios sociales.", "Me enfoqué en entender las estructuras sociopolíticas que afectan a las minorías.", "Desarrollé una visión crítica hacia la justicia social."]
+              title: "Highlights of \n Undergraduate Studies",
+              img: "/preaching-pictures/church 1.jpeg",
+              text: ["His diverse educational background includes a Bachelor of Arts in Psychology.", "He also studied the Study of Religions.", "He obtained these qualifications from the University of Ghana."]
             },
             {
-              title: "Énfasis de \n posgrado",
-              img: "/posgrado.avif",
-              text: ["Especialización en Teología y Ética Ministerial.", "Teología práctica, justicia social, y ministerio latino.", "Investigaciones centradas en el liderazgo transformador."]
+              title: "Details of my \n Postgraduate",
+              img: "/preaching-pictures/church 12.jpeg",
+              text: ["Robert Owusu Junior is currently pursuing a Master of Divinity degree at McCormick Theological Seminary.", "He is currently enrolled in the program.", "He is set to graduate in May 2026."]
             }
           ].map((item, idx) => (
             <div 
               key={idx} 
-              className="relative group overflow-hidden cursor-pointer bg-slate-900 border-b md:border-b-0 md:border-r border-slate-800 last:border-0 h-[500px] md:h-full transition-all duration-500"
+              className="relative group overflow-hidden cursor-pointer bg-slate-700 border-b md:border-b-0 md:border-r border-slate-800 last:border-0 h-[500px] md:h-full transition-all duration-500"
               onMouseEnter={() => setHoveredCard(idx)}
               onMouseLeave={() => setHoveredCard(null)}
               onClick={() => setSelectedCard(selectedCard === idx ? null : idx)}

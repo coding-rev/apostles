@@ -29,11 +29,11 @@ export default function Home() {
             {/* Image container – responsive */}
             <div className="relative md:absolute md:top-1/2 md:right-0 md:-translate-y-1/2 h-[300px] md:h-[740px] w-full md:w-[66%] opacity-60 mb-8 md:mb-0">
               <Image
-                src="/professional-man-headshot.png"
-                alt="Daniel Soto Gonzalez"
+                src="/homepage/owusu 1.jpeg"
+                alt="Owusu JuniorRobert"
                 fill
                 priority
-                className="object-cover"
+                className="object-contain md:object-fill rounded-lg"
               />
             </div>
 
@@ -43,7 +43,7 @@ export default function Home() {
                 Religion and Ethics Educator | Master of Arts in Ministry (MAM)
               </p>
               <h1 className="text-3xl md:text-6xl font-serif font-light leading-tight text-white">
-                Daniel Soto Gonzalez
+                Owusu JuniorRobert
               </h1>
             </div>
           </div>
@@ -53,10 +53,9 @@ export default function Home() {
         <section className="bg-gradient-to-r from-[#0e1a28] to-[#0b1622] py-12 md:py-20 px-4">
           <div className="max-w-6xl mx-auto">
             <p className="text-xl md:text-4xl text-white leading-relaxed mb-6 md:mb-8 font-light">
-             " La opción preferencial por los pobres no es una opción entre otras, sino que es la opción que define
-              nuestra identidad como cristianos you como iglesia."
+             " If you are a theologian, you truly pray.  If you truly pray, you are a theologian."
             </p>
-            <p className="text-slate-300 text-sm md:text-base">Gustavo Gutiérrez</p>
+            <p className="text-slate-300 text-sm md:text-base">Evagrius Ponticus</p>
           </div>
         </section>
 

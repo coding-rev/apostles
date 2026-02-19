@@ -15,16 +15,16 @@ export default function About() {
 
               {/* Background Image – fully visible */}
               <Image
-                src="/hero-background.avif"
-                alt="Mi Camino Background"
+                src="/preaching-pictures/church 19.jpeg"
+                alt="My Journey Background"
                 fill
                 priority
-                className="object-fit"
+                className="object-cover"
               />
               {/* Hero Text */}
               <div className="relative z-20 text-center">
-                <h1 className="text-3xl md:text-5xl lg:text-7xl font-bold tracking-tight text-white">
-                  Mi Camino
+                <h1 className="text-3xl md:text-5xl lg:text-7xl font-bold tracking-tight text-blue-800">
+                  My Journey: From Theology to Vocational Calling
                 </h1>
               </div>
 
@@ -86,7 +86,7 @@ export default function About() {
         <section className="py-6 bg-gradient-to-r from-[#0e1a28] to-[#0b1622] px-4 md:px-6">
           <div className="max-w-7xl mx-auto">
             <h2 className="text-2xl md:text-4xl lg:text-5xl font-bold text-center mb-8 md:mb-16 text-slate-500">
-              Anteriormente he respondido a mi vocación así:
+              Ways I’ve Responded to My calling
             </h2>
 
             <div className="space-y-12 md:space-y-20">
@@ -95,9 +95,9 @@ export default function About() {
               <div className="grid grid-cols-1 md:grid-cols-4 gap-6 items-center">
                 <div className="md:col-span-3 grid grid-cols-3 gap-4">
                   {[
-                    "https://www.youtube.com/embed/JDkH15QDJsc",
-                    "https://www.youtube.com/embed/yPdUQKWcGcw",
-                    "https://www.youtube.com/embed/JDkH15QDJsc",
+                    "https://www.youtube.com/embed/C_G1iZSUU2g?si=v0we64VqheYJeKti",
+                    "https://www.youtube.com/embed/wqPgoNBtOlA?si=uXFk62pfZMUTnS16",
+                    "https://www.youtube.com/embed/xuIDpSutdbs?si=uKsYfr1sf2ElSk9_",
                   ].map((src, i) => (
                     <div
                       key={i}
@@ -161,9 +161,9 @@ export default function About() {
               <div className="grid md:grid-cols-4 gap-8 items-center">
                 <div className="md:col-span-3 grid grid-cols-3 gap-6">
                   {[
-                    "https://www.youtube.com/embed/QfHvFL95r8g",
-                    "https://www.youtube.com/embed/kJleLq494J0",
-                    "https://www.youtube.com/embed/QfHvFL95r8g", 
+                    "https://www.youtube.com/embed/C_G1iZSUU2g?si=v0we64VqheYJeKti",
+                    "https://www.youtube.com/embed/wqPgoNBtOlA?si=uXFk62pfZMUTnS16",
+                    "https://www.youtube.com/embed/xuIDpSutdbs?si=uKsYfr1sf2ElSk9_", 
                   ].map((src, i) => (
                     <div
                       key={i}
