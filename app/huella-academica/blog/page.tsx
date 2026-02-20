@@ -6,36 +6,36 @@ import Link from "next/link"
 const artifacts = [
   {
     slug: "como-estudiar-la-biblia",
-    img: "/artifact-1.avif",
-    title: "Ensayo sobre 'Como estudiar la Biblia' de Alicia Vargas - (LBPC)",
-    desc: "Ante la extrema socialización de la Biblia, por la que se ha deshumanizado su mensaje y se ha...",
+    img: "/preaching-pictures/church 1.jpeg",
+    title: "Essay on 'How to Study the Bible' by Alicia Vargas - (LBPC)",
+    desc: "Given the extreme socialization of the Bible, through which its message has been dehumanized and...",
     date: "Mar 20, 2025",
     readTime: "8 min read",
     stats: { views: 245, comments: 12, likes: 38 }
   },
   {
     slug: "teologia-latinx",
-    img: "/artifact-2.avif",
-    title: "Importancia de la Teología Latinxs (TALL)",
-    desc: "En el marco de nuestros estudios sobre la teología latinx, hemos estudiado las migraciones hacia los...",
+    img: "/preaching-pictures/church 17.jpeg",
+    title: "Importance of Latinx Theology (TALL)",
+    desc: "In the context of our studies on Latinx theology, we have studied migrations towards the...",
     date: "Mar 15, 2025",
     readTime: "10 min read",
     stats: { views: 512, comments: 28, likes: 94 }
   },
   {
     slug: "un-partido-de-barrio",
-    img: "/artifact-3.avif",
-    title: "'Un Partido de Barrio' - Declaración Vocacional Revisada (PIF)",
-    desc: "Este proyecto de integración fe representa una reflexión profunda sobre mi vocación ministerial...",
+    img: "/preaching-pictures/church 3.jpeg",
+    title: "'A Neighborhood Party' - Revised Vocational Declaration (PIF)",
+    desc: "This faith integration project represents a deep reflection on my ministerial vocation...",
     date: "Mar 10, 2025",
     readTime: "7 min read",
     stats: { views: 189, comments: 8, likes: 45 }
   },
   {
     slug: "espiritu-libertador",
-    img: "/artifact-4.avif",
-    title: "Reseña de 'El Espíritu Libertador' de Eldin Villafañe - (TAHII)",
-    desc: "En el marco de nuestros estudios sobre la historia del cristianismo y el desarrollo de su pensamiento teológico...",
+    img: "/preaching-pictures/com.jpeg",
+    title: "Review of 'The Liberating Spirit' by Eldin Villafañe - (TAHII)",
+    desc: "In the context of our studies on the history of Christianity and the development of its theological thought...",
     date: "Mar 5, 2025",
     readTime: "9 min read",
     stats: { views: 267, comments: 15, likes: 62 }
@@ -52,7 +52,7 @@ export default function BlogPage() {
         <section className="bg-white border-b border-slate-200 py-16 md:py-20 px-4">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-4">All Posts</h1>
-            <p className="text-slate-600 text-lg">Exploración teológica y reflexión académica sobre fe, ministerio y justicia social</p>
+            <p className="text-slate-600 text-lg">Theological exploration and academic reflection on faith, ministry, and social justice</p>
           </div>
         </section>
 
@@ -78,10 +78,10 @@ export default function BlogPage() {
                       {/* Meta */}
                       <div className="flex items-center gap-3 mb-4">
                         <div className="w-8 h-8 rounded-full bg-blue-600 overflow-hidden flex-shrink-0 relative">
-                          <Image src="/profile-mini.avif" alt="Daniel Soto" fill className="object-cover" />
+                          <Image src="/homepage/Bob_ori_1.png" alt="Daniel Soto" fill className="object-cover" />
                         </div>
                         <div className="text-sm">
-                          <p className="font-semibold text-slate-900">Daniel Soto</p>
+                          <p className="font-semibold text-slate-900">Robert Owusu Junior</p>
                           <p className="text-slate-500 text-xs">{post.date} · {post.readTime}</p>
                         </div>
                       </div>

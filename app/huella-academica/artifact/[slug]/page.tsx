@@ -11,100 +11,100 @@ import InstagramIcon from "@/components/icons/InstagramIcon"
 
 const artifacts = {
   "como-estudiar-la-biblia": {
-    title: "Ensayo sobre 'Como estudiar la Biblia' de Alicia Vargas - (LBPC)",
-    author: "Daniel Soto",
+    title: "Essay on 'How to Study the Bible' by Alicia Vargas - (LBPC)",
+    author: "Robert Owusu Junior",
     date: "Mar 20, 2025",
     readTime: "8 min read",
-    img: "/artifact-1.avif",
-    content: `Ante la extrema socialización de la Biblia, por la que se ha deshumanizado su mensaje y se ha subordinado a intereses políticos e ideológicos, es necesario que como estudiantes de teología nos detengamos a reflexionar sobre cómo leemos la Biblia.
+    img: "/preaching-pictures/church 1.jpeg",
+    content: `Given the extreme socialization of the Bible, through which its message has been dehumanized and subordinated to political and ideological interests, it is necessary for us as theology students to pause and reflect on how we read the Bible.
 
-En el marco de nuestra clase de Lectura Bíblica en Perspectiva Cultural (LBPC), hemos tenido la oportunidad de profundizar en los métodos hermenéuticos que nos permiten acceder a las escrituras de manera más crítica y contextualizada.
+In the context of our Cultural Perspective Biblical Reading (LBPC) class, we have had the opportunity to delve into hermeneutical methods that allow us to access the scriptures in a more critical and contextualized way.
 
-Alicia Vargas, en su ensayo "Cómo estudiar la Biblia", nos presenta un acercamiento que va más allá de la lectura superficial, invitándonos a considerar los contextos sociales, políticos y económicos en los que fueron escritos estos textos.
+Alicia Vargas, in her essay "How to Study the Bible", presents an approach that goes beyond superficial reading, inviting us to consider the social, political, and economic contexts in which these texts were written.
 
-La importancia de este tipo de acercamiento radica en que nos permite:
+The importance of this type of approach lies in that it allows us to:
 
-1. **Descolonizar nuestra lectura**: Reconocer que muchas interpretaciones bíblicas han sido utilizadas para justificar sistemas opresivos contra comunidades marginadas, especialmente las comunidades latinx.
+1. **Decolonize our reading**: Recognize that many biblical interpretations have been used to justify oppressive systems against marginalized communities, especially Latinx communities.
 
-2. **Contextualizar la palabra de Dios**: Entender que la Biblia no es un documento atemporal, sino un texto que debe leerse en diálogo con realidades concretas.
+2. **Contextualize God's word**: Understand that the Bible is not a timeless document, but a text that must be read in dialogue with concrete realities.
 
-3. **Recuperar voces silenciadas**: A través de la hermenéutica latina y feminista, podemos rescatar las perspectivas de aquellos que históricamente han sido excluidos de la interpretación bíblica.
+3. **Recover silenced voices**: Through Latin and feminist hermeneutics, we can rescue the perspectives of those who have historically been excluded from biblical interpretation.
 
-En conclusión, estudiar la Biblia de manera crítica y contextualizada es esencial para quienes nos comprometemos con el ministerio profético y la justicia social.`,
+In conclusion, studying the Bible in a critical and contextualized way is essential for those of us committed to prophetic ministry and social justice.`,
     stats: { views: 245, comments: 12, likes: 38 },
   },
   "teologia-latinx": {
-    title: "Importancia de la Teología Latinxs (TALL)",
-    author: "Daniel Soto",
+    title: "Importance of Latinx Theology (TALL)",
+    author: "Robert Owusu Junior",
     date: "Mar 15, 2025",
     readTime: "10 min read",
-    img: "/artifact-2.avif",
-    content: `La teología latinx emerge como una respuesta profética a las realidades específicas de las comunidades latinas y latinoamericanas en contextos de migración, marginación y búsqueda de justicia.
+    img: "/preaching-pictures/church 17.jpeg",
+    content: `Latinx theology emerges as a prophetic response to the specific realities of Latin and Latin American communities in contexts of migration, marginalization, and the search for justice.
 
-En el marco de nuestros estudios sobre la teología latinx, hemos estudiado las migraciones hacia los Estados Unidos, los desafíos que enfrentan nuestras comunidades y cómo la fe puede ser una fuente de resistencia y esperanza.
+In the context of our studies on Latinx theology, we have studied migrations to the United States, the challenges our communities face, and how faith can be a source of resistance and hope.
 
-La importancia de la Teología Latinx (TALL) radica en su capacidad de articular una visión teológica que sea:
+The importance of Latinx Theology (TALL) lies in its ability to articulate a theological vision that is:
 
-**Contextual**: Nacida de las realidades concretas de nuestras comunidades
-**Profética**: Que critique las estructuras de injusticia
-**Liberadora**: Que ofrezca caminos hacia la dignidad y la justicia
+**Contextual**: Born from the concrete realities of our communities
+**Prophetic**: That critiques structures of injustice
+**Liberating**: That offers paths toward dignity and justice
 
-En la actualidad, la Teología Latinx es más importante que nunca. Las comunidades migrantes y latinas enfrentan desafíos sin precedentes: políticas discriminatorias, violencia xenófoba, explotación laboral y acceso limitado a servicios básicos.
+Currently, Latinx Theology is more important than ever. Migrant and Latin communities face unprecedented challenges: discriminatory policies, xenophobic violence, labor exploitation, and limited access to basic services.
 
-Desde la fe, podemos articular una respuesta que no sea solo de resistencia, sino también de construcción de alternativas. La Teología Latinx nos enseña que el Dios de la Biblia es un Dios de los oprimidos, que se identifica con los pobres y los marginados.
+From faith, we can articulate a response that is not only resistance, but also the construction of alternatives. Latinx Theology teaches us that the God of the Bible is a God of the oppressed, who identifies with the poor and marginalized.
 
-Conclusión
+Conclusion
 
-La Teología Latinx es una invitación a reimaginar nuestro compromiso ministerial desde las realidades específicas de nuestras comunidades. No es una teología de lujo, sino una teología de necesidad y de esperanza.`,
+Latinx Theology is an invitation to reimagine our ministerial commitment from the specific realities of our communities. It is not a theology of luxury, but a theology of necessity and hope.`,
     stats: { views: 512, comments: 28, likes: 94 },
   },
   "un-partido-de-barrio": {
-    title: "'Un Partido de Barrio' - Declaración Vocacional Revisada (PIF)",
-    author: "Daniel Soto",
+    title: "'A Neighborhood Party' - Revised Vocational Declaration (PIF)",
+    author: "Robert Owusu Junior",
     date: "Mar 10, 2025",
     readTime: "7 min read",
-    img: "/artifact-3.avif",
-    content: `Este proyecto de integración fe (PIF) representa una reflexión profunda sobre mi vocación ministerial en el contexto de las comunidades urbanas latinas.
+    img: "/preaching-pictures/church 3.jpeg",
+    content: `This faith integration project (PIF) represents a deep reflection on my ministerial vocation in the context of urban Latin communities.
 
-El título "'Un Partido de Barrio'" evoca la experiencia de crecimiento en un barrio, donde el fútbol no era solo un juego, sino un espacio de comunidad, identidad y resistencia.
+The title "A Neighborhood Party" evokes the experience of growing up in a neighborhood, where soccer was not just a game, but a space for community, identity, and resistance.
 
-Conocer distintas visiones acerca de lo que la Biblia, la vocación, el bautismo y la eucaristía tienen para decirnos sobre la vida comunitaria ha sido fundamental en mi formación.
+Knowing different visions about what the Bible, vocation, baptism, and Eucharist have to tell us about community life has been fundamental in my formation.
 
-A través de este PIF, he explorado:
+Through this PIF, I have explored:
 
-- La eclesiología en contextos urbanos marginales
-- El rol profético de la iglesia en la transformación social
-- La liturgia como acto político de resistencia
-- La espiritualidad como fundamento de la organización comunitaria
+- Ecclesiology in marginal urban contexts
+- The prophetic role of the church in social transformation
+- Liturgy as a political act of resistance
+- Spirituality as the foundation of community organization
 
-Mi vocación se articula alrededor de la pregunta: ¿Cómo puede la iglesia ser una comunidad que celebra, denuncia y anuncia un mundo diferente en contextos de opresión?
+My vocation revolves around the question: How can the church be a community that celebrates, denounces, and announces a different world in contexts of oppression?
 
-Este proyecto es un testimonio de mi compromiso con las comunidades que sirvo y un registro de mi crecimiento teológico y espiritual.`,
+This project is a testimony of my commitment to the communities I serve and a record of my theological and spiritual growth.`,
     stats: { views: 189, comments: 8, likes: 45 },
   },
   "espiritu-libertador": {
-    title: "Reseña de 'El Espíritu Libertador' de Eldin Villafañe - (TAHII)",
-    author: "Daniel Soto",
+    title: "Review of 'The Liberating Spirit' by Eldin Villafañe - (TAHII)",
+    author: "Robert Owusu Junior",
     date: "Mar 5, 2025",
     readTime: "9 min read",
-    img: "/artifact-4.avif",
-    content: `En el marco de nuestros estudios sobre la historia del cristianismo y el desarrollo de su pensamiento teológico, hemos tenido la oportunidad de leer y reflexionar sobre "El Espíritu Libertador" de Eldin Villafañe.
+    img: "/preaching-pictures/church 14.jpeg",
+    content: `In the context of our studies on the history of Christianity and the development of its theological thought, we have had the opportunity to read and reflect on "The Liberating Spirit" by Eldin Villafañe.
 
-Esta obra es fundamental para entender cómo el Espíritu Santo ha actuado a lo largo de la historia de la iglesia, especialmente en contextos de transformación social y liberación.
+This work is fundamental to understanding how the Holy Spirit has acted throughout the history of the church, especially in contexts of social transformation and liberation.
 
-Villafañe nos presenta una teología del Espíritu Santo que es:
+Villafañe presents us with a theology of the Holy Spirit that is:
 
-**Profética**: El Espíritu nos llama a denunciar las injusticias
-**Liberadora**: El Espíritu nos empodera para la transformación
-**Comunitaria**: El Espíritu nos reúne en comunidad de resistencia
+**Prophetic**: The Spirit calls us to denounce injustices
+**Liberating**: The Spirit empowers us for transformation
+**Communal**: The Spirit gathers us in a community of resistance
 
-La importancia de esta obra radica en su capacidad de conectar la tradición pentecostal con la teología de la liberación, mostrando cómo estas dos corrientes teológicas pueden dialogar y enriquecerse mutuamente.
+The importance of this work lies in its ability to connect the Pentecostal tradition with liberation theology, showing how these two theological currents can dialogue and enrich each other.
 
-Para las comunidades latinx, esta reflexión es especialmente relevante. El pentecostalismo ha sido una fuerza poderosa en nuestras comunidades, pero a menudo ha sido malinterpretado como una fuerza apolítica. Villafañe nos ayuda a recuperar la dimensión profética del pentecostalismo latino.
+For Latinx communities, this reflection is especially relevant. Pentecostalism has been a powerful force in our communities, but it has often been misinterpreted as an apolitical force. Villafañe helps us recover the prophetic dimension of Latin Pentecostalism.
 
-Conclusión
+Conclusion
 
-"El Espíritu Libertador" es una invitación a descubrir cómo el Espíritu Santo continúa actuando en la historia, impulsándonos hacia la justicia y la liberación.`,
+"The Liberating Spirit" is an invitation to discover how the Holy Spirit continues to act in history, driving us toward justice and liberation.`,
     stats: { views: 267, comments: 15, likes: 62 },
   },
 }
@@ -145,7 +145,7 @@ export default async function ArtifactDetail({ params }: { params: Promise<{ slu
           {/* Author Info */}
           <div className="flex items-center gap-3 mb-6">
             <div className="w-10 h-10 rounded-full bg-blue-600 overflow-hidden relative flex-shrink-0">
-              <Image src="/profile-mini.avif" alt="Daniel Soto" fill className="object-cover" />
+              <Image src="/homepage/Bob_ori_1.png" alt="Robert Owusu Junior" fill className="object-cover" />
             </div>
             <div>
               <p className="font-semibold text-slate-900">{artifact.author}</p>
