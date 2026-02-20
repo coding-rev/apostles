@@ -18,7 +18,7 @@ export default function MarcoProfessional() {
           <div className="max-w-7xl mx-auto">
             <div className="relative h-[250px] md:h-[240px] w-full flex items-center justify-center overflow-hidden rounded-sm shadow-2xl">
               <Image 
-                src="/preaching-pictures/com 1.jpeg" 
+                src="/preaching-pictures/com.jpeg" 
                 alt="Profesional Framework Background" 
                 fill 
                 priority

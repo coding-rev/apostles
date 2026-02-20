@@ -133,7 +133,7 @@ export default function Home() {
               onClick={() => setSelectedCard(selectedCard === "mission" ? null : "mission")}
             >
               <Image
-                src="/preaching-pictures/com 1.jpeg"
+                src="/preaching-pictures/com.jpeg"
                 alt="Mission"
                 fill
                 className={`object-cover opacity-30 transition-all duration-500 ${
