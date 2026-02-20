@@ -8,9 +8,9 @@ const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Daniel Soto Gonzalez | Religion & Ethics Educator",
-  description: "Portfolio of Daniel Soto Gonzalez, Religion and Ethics Educator with Master of Arts in Ministry",
-  generator: "Pundit Studio",
+  title: "Robert Owusu Junior | Religion & Ethics Educator",
+  description: "Portfolio of Robert Owusu Junior, Religion and Ethics Educator with Master of Arts in Ministry",
+  // generator: "Pundit Studio",
 }
 
 export default function RootLayout({
