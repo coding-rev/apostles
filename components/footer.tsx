@@ -5,6 +5,7 @@ import XIcon from "@/components/icons/XIcon"
 import LinkedInIcon from "@/components/icons/LinkedInIcon"
 import TikTokIcon from "@/components/icons/TikTokIcon"
 import InstagramIcon from "@/components/icons/InstagramIcon"
+import { YoutubeIcon } from "lucide-react"
 
 export default function Footer() {
   return (
@@ -42,8 +43,8 @@ export default function Footer() {
             <a href="#" aria-label="TikTok" className="hover:text-blue-500 transition-colors">
               <TikTokIcon className="w-9 h-9" />
             </a>
-            <a href="#" aria-label="Instagram" className="hover:text-blue-500 transition-colors">
-              <InstagramIcon className="w-8 h-8" />
+            <a href="https://www.youtube.com/@libertybaptistchurchofchicago" aria-label="Youtube" className="hover:text-blue-500 transition-colors">
+              <YoutubeIcon className="w-8 h-8" />
             </a>
             <a href="#" aria-label="Facebook" className="hover:text-blue-500 transition-colors">
               <FacebookIcon className="w-8 h-8" />

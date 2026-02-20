@@ -229,7 +229,7 @@ export default function HuellaAcademica() {
                   <div className="p-6 flex flex-col flex-1">
                     <div className="flex items-center gap-2 mb-4">
                       <div className="w-6 h-6 rounded-full bg-blue-500 overflow-hidden relative">
-                         <Image src="/profile-mini.avif" alt="Author" fill className="object-cover" />
+                         <Image src="/homepage/Bob_ori_1.png" alt="Author" fill className="object-cover" />
                       </div>
                       <span className="text-[10px] text-slate-500 font-medium">Robert Owusu Junior</span>
                     </div>

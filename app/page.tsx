@@ -29,7 +29,7 @@ export default function Home() {
             {/* Image container – responsive */}
             <div className="relative md:absolute md:top-1/2 md:right-0 md:-translate-y-1/2 h-[300px] md:h-[740px] w-full md:w-[66%] opacity-60 mb-8 md:mb-0">
               <Image
-                src="/homepage/owusu.jpeg"
+                src="/homepage/robert.jpeg"
                 alt="Owusu JuniorRobert"
                 fill
                 priority
