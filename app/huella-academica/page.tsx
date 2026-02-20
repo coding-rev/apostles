@@ -21,7 +21,7 @@ export default function HuellaAcademica() {
           <div className="max-w-7xl mx-auto">
             <div className="relative h-[250px] md:h-[240px] w-full flex items-center justify-center overflow-hidden shadow-2xl">
               <Image 
-                src="/preaching-pictures/com 1.jpeg" 
+                src="/preaching-pictures/com.jpeg" 
                 alt="Academic Footprint Background" 
                 fill 
                 priority
@@ -65,7 +65,7 @@ export default function HuellaAcademica() {
               },
               {
                 title: "Conference Panelist",
-                img: "/preaching-pictures/com 1.jpeg",
+                img: "/preaching-pictures/com.jpeg",
                 text: "Presented on theology, migration, and ecological justice at academic and community forums."
               },
               {

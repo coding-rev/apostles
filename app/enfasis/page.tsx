@@ -43,7 +43,7 @@ export default function Enfasis() {
     },
     { 
       label: "Hospitality & Welcome Practices", 
-      img: "/preaching-pictures/com 1.jpeg", 
+      img: "/preaching-pictures/com.jpeg", 
       url: "/huella-academica",
       size: "h-58"
     },
