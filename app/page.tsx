@@ -10,12 +10,12 @@ export default function Home() {
   const [selectedCard, setSelectedCard] = useState<"bio" | "vision" | "mission" | null>(null)
 
   const bioText =
-    "These are the communities with which I share a common vision, mission, and vocation. I serve and reflect with them. I receive feedback and collaboration from them."
+    "Robert Owusu Junior is a dedicated minister and youth organizer pursuing a Master of Divinity at McCormick Theological Seminary (expected May 2026). Born in a deprived village in Ghana and inspired by his mother Kate, he holds a BA in Psychology and the Study of Religions from the University of Ghana and has served in leadership roles across Ghanaian Baptist ministries and in Chicago."
 
   const vissionText =
-    "Vision for the Latin community. My goal is to create a future where these communities find equal opportunities and face their challenges with hope and dignity."
+    "A future where young people and communities are restored to flourishing — spiritually, socially, and ecologically — through prayer, education, and committed Christian stewardship."
   const missionText =
-    "Mission for the Latin community. My goal is to create a future where these communities find equal opportunities and face their challenges with hope and dignity."
+    "To empower youth and communities through organizing, prayer ministry, pastoral leadership, education, and active environmental reclamation, offering practical care, strategic insight, and hope wherever he serves."
 
   return (
     <div className="bg-gradient-to-r from-[#0e1a28] to-[#0b1622] text-white min-h-screen flex flex-col">
@@ -29,7 +29,7 @@ export default function Home() {
             {/* Image container – responsive */}
             <div className="relative md:absolute md:top-1/2 md:right-0 md:-translate-y-1/2 h-[300px] md:h-[740px] w-full md:w-[66%] opacity-60 mb-8 md:mb-0">
               <Image
-                src="/homepage/owusu 1.jpeg"
+                src="/homepage/owusu.jpeg"
                 alt="Owusu JuniorRobert"
                 fill
                 priority
@@ -71,7 +71,7 @@ export default function Home() {
               onClick={() => setSelectedCard(selectedCard === "bio" ? null : "bio")}
             >
               <Image
-                src="/community-gathering-diverse-people.jpg"
+                src="/preaching-pictures/church 19.jpeg"
                 alt="Bio"
                 fill
                 className={`object-cover opacity-30 transition-all duration-500 ${
@@ -102,7 +102,7 @@ export default function Home() {
               onClick={() => setSelectedCard(selectedCard === "vision" ? null : "vision")}
             >
               <Image
-                src="/people-helping-community-outreach.jpg"
+                src="/preaching-pictures/church 16.jpeg"
                 alt="Vision"
                 fill
                 className={`object-cover opacity-30 transition-all duration-500 ${
@@ -133,7 +133,7 @@ export default function Home() {
               onClick={() => setSelectedCard(selectedCard === "mission" ? null : "mission")}
             >
               <Image
-                src="/people-helping-community-outreach.jpg"
+                src="/preaching-pictures/com 1.jpeg"
                 alt="Mission"
                 fill
                 className={`object-cover opacity-30 transition-all duration-500 ${
@@ -169,8 +169,9 @@ export default function Home() {
               Communities<br />of Practice
             </h2>
             <p className="text-slate-300 text-xs md:text-sm leading-relaxed max-w-xs">
-              These are the communities with which I share a common vision, mission, and
-              vocation. I serve and reflect with them. I receive feedback and collaboration from them.
+              These communities shape and sustain Robert's ministry — youth organizing,
+              prayer ministry, pastoral leadership, and ecological stewardship. He serves,
+              learns, and partners with them to bring practical care, education, and hope.
             </p>
           </div>
 
@@ -181,8 +182,9 @@ export default function Home() {
               />
             </div>
             <p className="text-slate-300 text-xs md:text-sm leading-relaxed">
-              This is where I have congregated since 2017. In this community of
-              service in the departments of Media, Missions, Education, and Preaching.
+              Congregated here since 2017, serving across Media, Missions, Education,
+              and Preaching. This community has been central to his pastoral and youth
+              work, providing ongoing opportunities for formation and service.
             </p>
           </div>
 
@@ -193,8 +195,9 @@ export default function Home() {
               />
             </div>
             <p className="text-slate-300 text-xs md:text-sm leading-relaxed">
-              This is where I have worked full-time since 2020 as Lead Educator
-              in the La Jornada Program, dedicated to serving Unaccompanied Foreign Children.
+              Lead Educator since 2020 in the La Jornada Program, serving unaccompanied
+              children and young people. His work here centers on education, care, and
+              creating safe pathways for vulnerable youth.
             </p>
           </div>
 
@@ -205,9 +208,9 @@ export default function Home() {
               />
             </div>
             <p className="text-slate-300 text-xs md:text-sm leading-relaxed">
-              This is where I have been doing my internship since 2024 as Coordinator of New
-              Alliances, dedicated to connecting Churches and newcomers with our
-              services.
+              Internship since 2024 as Coordinator of New Alliances, connecting churches,
+              community partners, and newcomers to practical services and integration
+              supports — work that complements his commitment to accompaniment and care.
             </p>
           </div>
         </div>

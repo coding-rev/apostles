@@ -21,17 +21,22 @@ export default function HuellaAcademica() {
           <div className="max-w-7xl mx-auto">
             <div className="relative h-[250px] md:h-[240px] w-full flex items-center justify-center overflow-hidden shadow-2xl">
               <Image 
-                src="/academic-hero.avif" 
+                src="/preaching-pictures/com 1.jpeg" 
                 alt="Academic Footprint Background" 
                 fill 
                 priority
                 className="object-cover"
               />
-              <div className="absolute inset-0 bg-black/50 z-10" />
-              <div className="relative z-20 text-center">
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent z-10" />
+              <div className="relative z-20 text-center px-4">
                 <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-white">
-                  Academic Footprint
+                  Professional & Academic Footprint
                 </h1>
+                <p className="mt-3 text-sm text-slate-300 max-w-3xl mx-auto">
+                  A summary of Robert Owusu Junior’s ministerial formation, academic work,
+                  and professional engagements — spanning youth organizing, pastoral leadership,
+                  prayer ministry, and ecological stewardship in Ghana and the United States.
+                </p>
               </div>
             </div>
           </div>
@@ -44,28 +49,29 @@ export default function HuellaAcademica() {
               MINISTERIAL LEARNING EXPERIENCES
             </h2>
             <p className="text-slate-300 leading-relaxed max-w-4xl text-sm md:text-base">
-              Throughout my vocational path, I have had various experiences that have shaped my ministerial approach. 
-              Throughout my vocational path, I have had various experiences that have shaped my ministerial approach. 
-              Throughout my vocational path, I have had various experiences that have shaped my ministerial approach. 
+              Robert's vocational journey began in a small Ghanaian village and has grown through
+              pastoral leadership, youth organizing, and educational ministry. His roles in the
+              Ghana Baptist Convention, founding the Spiritlife Gospel Movement, and serving in
+              Chicago have deeply shaped his approach to accompaniment, prayer, and social action.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 h-auto md:h-[500px] gap-0 overflow-hidden shadow-2xl">
             {[
-              { 
-                title: "Student \n Deacon", 
-                img: "/diacono.avif", 
-                text: "Active participation in student community leadership, fostering spaces for dialogue and spiritual support." 
+              {
+                title: "Youth Organizer\n& Deacon",
+                img: "/preaching-pictures/church 5.jpeg",
+                text: "Leadership in student and youth ministry, founding prayer groups, and organizing programs for young people."
               },
-              { 
-                title: "Panelist", 
-                img: "/panelista.avif", 
-                text: "Contribution in academic and community forums on contemporary theology and social justice." 
+              {
+                title: "Conference Panelist",
+                img: "/preaching-pictures/com 1.jpeg",
+                text: "Presented on theology, migration, and ecological justice at academic and community forums."
               },
-              { 
-                title: "Preacher", 
-                img: "/predicador.avif", 
-                text: "This May 6, 2025, I will be sharing a brief sermon in McCormick's Community Worship Service." 
+              {
+                title: "Pastoral Minister",
+                img: "/preaching-pictures/p1.png",
+                text: "Pastoral roles in Ghana and Chicago, including Solid Rock Baptist Church and ministry at Liberty Baptist Church of Chicago."
               }
             ].map((item, idx) => (
               <div 
@@ -115,20 +121,23 @@ export default function HuellaAcademica() {
         <section className="py-10 px-6 max-w-8xl mx-auto">
           <div className="mb-10">
             <h2 className="text-xl uppercase tracking-[0.2em] text-white mb-6 font-bold">
-              UNDERGRADUATE PROGRAM LEARNING
+              ACADEMIC LEARNING & FORMATION
             </h2>
             <p>
-              My academic training at McCormick has been essential for my theological and ministerial growth. Through the courses and projects completed, I have acquired a solid foundation that has allowed me to deepen my vocation and service to the communities I serve. 
-              Below, I share some of the learning artifacts that evidence this process.
+              Robert completed a BA in Psychology and the Study of Religions at the University of Ghana
+              and is completing an M.Div. at McCormick Theological Seminary (expected May 2026).
+              His coursework and projects have informed a practical theology oriented toward youth
+              empowerment, migrant accompaniment, and environmental stewardship. Below are selected
+              learning artifacts and projects.
             </p>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 h-auto md:h-[700px]">
             {[
-              { title: "Reading the Bible from a Cultural Perspective", img: "/bible-study.avif", text: "Hermeneutical analysis from specific social contexts." },
-              { title: "Latinx Theology", img: "/latinx-theology.avif", text: "Study of theological voices in the Hispanic/Latin context." },
-              { title: "PIF", img: "/pif.avif", text: "Integration project on faith practice and ministry." },
-              { title: "Theology and History II", img: "/history-ii.avif", text: "Exploration of ecclesiastical movements throughout the centuries." }
+              { title: "Reading the Bible from a Cultural Perspective", img: "/preaching-pictures/church 3.jpeg", text: "Hermeneutical analysis attentive to context and community." },
+              { title: "Latinx Theology & Migration", img: "/preaching-pictures/church 4.jpeg", text: "Theological responses to migration and the experiences of Latinx communities." },
+              { title: "Integration Project (PIF)", img: "/preaching-pictures/church 15.jpeg", text: "Project integrating faith practice, pastoral care, and community initiatives." },
+              { title: "History of Theology II", img: "/preaching-pictures/church 18.jpeg", text: "Critical study of ecclesial movements and their social impacts." }
             ].map((item, idx) => (
               <div 
                 key={idx} 
@@ -185,14 +194,14 @@ export default function HuellaAcademica() {
             {[
               {
                 slug: "como-estudiar-la-biblia",
-                img : "/artifact-1.avif",
+                img : "/preaching-pictures/church 2.jpeg",
                 title: "Essay on 'How to Study the Bible' by Alicia Vargas - (LBPC)",
                 desc: "Given the extreme socialization of the Bible, by which its message has been dehumanized and...",
                 stats: { views: 5, comments: 0 }
               },
               {
                 slug: "teologia-latinx",
-                img : "/artifact-2.avif",
+                img : "/preaching-pictures/church 20.jpeg",
                 title: "Importance of Latinx Theology (TALL)",
                 desc: "In the framework of our studies on Latinx theology, we have studied migrations towards...",
                 stats: { views: 7, comments: 0 }
@@ -222,7 +231,7 @@ export default function HuellaAcademica() {
                       <div className="w-6 h-6 rounded-full bg-blue-500 overflow-hidden relative">
                          <Image src="/profile-mini.avif" alt="Author" fill className="object-cover" />
                       </div>
-                      <span className="text-[10px] text-slate-500 font-medium">Daniel Soto</span>
+                      <span className="text-[10px] text-slate-500 font-medium">Robert Owusu Junior</span>
                     </div>
                     <h3 className="text-slate-900 font-bold text-sm leading-snug mb-3 group-hover:text-orange-600 transition-colors">
                       {post.title}

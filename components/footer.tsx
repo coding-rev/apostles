@@ -23,7 +23,7 @@ export default function Footer() {
                   href="mailto:danielsotogonzalez@gmail.com"
                   className="hover:text-blue-500 transition-colors"
                 >
-                  danielsotogonzalez@gmail.com
+                  robberowusujnr@gmail.com
                 </a>
               </p>
               <p>
@@ -59,7 +59,7 @@ export default function Footer() {
 
         {/* Copyright */}
         <div className="border-t border-white-700 pt-6 md:pt-8 text-white-400 text-xs md:text-sm">
-          <p>© 2025 by Daniel Soto Gonzalez. Portfolio Site.</p>
+          <p>© 2026 by Robbert Owusu Junior. Portfolio Site.</p>
         </div>
       </div>
     </footer>

@@ -11,52 +11,52 @@ export default function Enfasis() {
   // Update these paths to match the files in your /public folder
   const pdfArtifacts = [
     { 
-      title: "Biblical Foundations for Hospitality", 
-      file: "/docs/biblical-foundations.pdf" 
+      title: "Biblical Foundations for Hospitality — Robert Owusu Junior", 
+      file: "/files/towards-environmental-recovery 1.pdf" 
     },
     { 
-      title: "Entering the Discussion on Theology of Migration", 
-      file: "/docs/theology-of-migration.pdf" 
+      title: "Theology of Migration: Reflections and Practice", 
+      file: "/files/towards-environmental-recovery 2.pdf" 
     },
     { 
-      title: "The Role of Churches in the Refugee/Migration Crisis (1)", 
-      file: "/docs/church-role-part1.pdf" 
+      title: "Churches & the Migration Crisis — Part 1", 
+      file: "/files/towards-environmental-recovery 3.pdf" 
     },
     { 
-      title: "The Role of Churches in the Refugee/Migration Crisis (2)", 
-      file: "/docs/church-role-part2.pdf" 
+      title: "Churches & the Migration Crisis — Part 2", 
+      file: "/files/towards-environmental-recovery 4.pdf" 
     },
   ];
 
   const photoLinks = [
     { 
-      label: "How can the church get involved?", 
-      img: "/images/church-1.avif", 
-      url: "https://example.com/resource-1",
+      label: "Youth Organizing & Programs", 
+      img: "/preaching-pictures/church 16.jpeg", 
+      url: "/marco-professional",
       size: "h-85"
     },
     { 
-      label: "Do you know your rights as a migrant?", 
-      img: "/images/rights-1.avif", 
+      label: "Know Your Rights (migrants)", 
+      img: "/preaching-pictures/church 17.jpeg", 
       url: "/blog/derechos-migrante",
       size: "h-68"
     },
     { 
-      label: "How to open your home?", 
-      img: "/images/hospitality-1.avif", 
-      url: "https://example.com/hospitality-guide",
+      label: "Hospitality & Welcome Practices", 
+      img: "/preaching-pictures/com 1.jpeg", 
+      url: "/huella-academica",
       size: "h-58"
     },
     { 
-      label: "Do you want to be a volunteer?", 
-      img: "/images/volunteer-1.avif", 
+      label: "Volunteer & Partnership", 
+      img: "/preaching-pictures/church 1.jpeg", 
       url: "/contact",
       size: "h-58"
     },
     { 
-      label: "Our stories matter!", 
-      img: "/images/stories-1.avif", 
-      url: "/portfolio/stories",
+      label: "Stories & Testimonies", 
+      img: "/preaching-pictures/church 19.jpeg", 
+      url: "/blog",
       size: "h-56"
     }
   ];
@@ -71,13 +71,18 @@ export default function Enfasis() {
           <div className="max-w-7xl mx-auto">
             <div className="relative h-[250px] md:h-[240px] w-full flex items-center justify-center overflow-hidden shadow-2xl">
               <Image 
-                src="/academic-hero.avif" 
+                src="/preaching-pictures/church 17.jpeg" 
                 alt="Academic Project Emphasis Background"  fill  priority className="object-cover"
               />
-              <div className="relative z-20 text-center">
+              <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/40 to-transparent z-10" />
+              <div className="relative z-20 text-center px-4">
                 <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-white italic font-serif">
-                  Academic Project Emphasis
+                  Focus & Emphases
                 </h1>
+                <p className="mt-4 text-sm text-slate-300 max-w-2xl mx-auto">
+                  Areas of sustained work and study: youth organizing, prayer ministry,
+                  pastoral leadership, education for migrants, and environmental reclamation.
+                </p>
               </div>
             </div>
           </div>
@@ -89,26 +94,19 @@ export default function Enfasis() {
             {/* Left Content Column */}
             <div className="space-y-8">
               <h2 className="text-4xl md:text-6xl font-bold leading-tight">
-                Ministry to the <br /> Newly Arrived
+                Ministry Emphases
               </h2>
               <div className="space-y-6 text-slate-300 leading-relaxed text-sm md:text-base">
                 <p>
-                  My final project focuses on ministry to the newly arrived. 
-                  This work reflects the learning outcomes acquired...
-                  My final project focuses on ministry to the newly arrived. 
-                  This work reflects the learning outcomes acquired...
-                  My final project focuses on ministry to the newly arrived. 
-                  This work reflects the learning outcomes acquired...
-                  My final project focuses on ministry to the newly arrived. 
-                  This work reflects the learning outcomes acquired...
+                  Robert centers his work on empowering young people, forming prayerful
+                  communities, and equipping churches to welcome and support migrants.
+                  Trained in theology and pastoral ministry, he combines academic study
+                  with hands-on leadership in Ghana and Chicago to develop sustainable
+                  programs for education, accompaniment, and ecological reclamation.
                 </p>
                 <p className="italic text-slate-400">
-                  Click on the images to the right to explore resources and participation guides.
-                  Click on the images to the right to explore resources and participation guides.
-                  Click on the images to the right to explore resources and participation guides.
-                  Click on the images to the right to explore resources and participation guides.
-                  Click on the images to the right to explore resources and participation guides.
-                  Click on the images to the right to explore resources and participation guides.
+                  Explore the resources to the right for practical guides, rights
+                  information, volunteer pathways, and stories from the communities he serves.
                 </p>
               </div>
             </div>
@@ -142,11 +140,19 @@ export default function Enfasis() {
         {/* 3. Reflexiones sobre Migracion Section */}
         <section className="py-10 px-6">
           <div className="max-w-7xl mx-auto">
-            <h2 className="text-4xl md:text-6xl font-bold mb-8 italic font-serif">Reflections on Migration and Ministry</h2>
+            <h2 className="text-4xl md:text-6xl font-bold mb-8 italic font-serif">Selected Writings & Reflections</h2>
             <p>
-              The following reflections address themes of leadership, social justice, and ministry, with a particular focus on Latin and migrant communities. 
-              Through them, I explore how the church can play a crucial role in accompanying and supporting vulnerable communities today, 
-              particularly focused on migrants and refugees.
+              These writings and resources reflect Robert's work at the intersection of
+              theology, pastoral care, and advocacy for migrants and young people. They
+              draw on his background in Ghanaian ministry leadership, his role as Lead
+              Educator at NYAP, and his ongoing pastoral work in Chicago.
+            </p>
+            <p className="mt-4 text-slate-300">
+              Robert is completing an M.Div. at McCormick Theological Seminary (expected May 2026).
+              His vocational background includes serving as pastor at Solid Rock Baptist Church
+              (Dunkwa-Kyekyewere), President of the National Union of Baptist Students (NUBS-LEGON, 2013),
+              founder of the Spiritlife Gospel Movement (Nkoransa-Kumasi), and minister at Liberty Baptist
+              Church of Chicago.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-4 lg:grid-cols-4 gap-8 mt-16">
               {pdfArtifacts.map((pdf, idx) => (
@@ -158,7 +164,7 @@ export default function Enfasis() {
                   {/* PDF Visual with Download Link */}
                   <a 
                     href={pdf.file} 
-                    download 
+                    download={`${pdf.title}.pdf`}
                     className="relative w-16 h-20 bg-white rounded-sm shadow-xl flex flex-col items-center justify-center transition-all duration-300 group-hover:-translate-y-2 group-hover:shadow-orange-500/20"
                   >
                     <div className="absolute top-0 right-0 w-0 h-0 border-t-[15px] border-t-[#111a2e] border-l-[15px] border-l-transparent"></div>
@@ -172,9 +178,10 @@ export default function Enfasis() {
 
                   <a 
                     href={pdf.file} 
-                    download
+                    download={`${pdf.title}.pdf`}
                     className="mt-6 text-[10px] font-bold uppercase tracking-[0.2em] text-slate-500 group-hover:text-orange-500 transition-colors"
                   >
+                    Download
                   </a>
                 </div>
               ))}

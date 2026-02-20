@@ -21,9 +21,10 @@ export default function About() {
                 priority
                 className="object-cover"
               />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/40 to-transparent z-10" />
               {/* Hero Text */}
               <div className="relative z-20 text-center">
-                <h1 className="text-3xl md:text-5xl lg:text-7xl font-bold tracking-tight text-slate-600">
+                <h1 className="text-3xl md:text-5xl lg:text-7xl font-bold tracking-tight text-white">
                   My Journey: From Theology to Vocational Calling
                 </h1>
               </div>
@@ -32,29 +33,30 @@ export default function About() {
           </div>
         </section>
 
-        {/* 2. Ikigai Section */}
+        {/* 2. Formation & Calling Section */}
         <section className="py-12 md:py-20 px-4 md:px-6 max-w-7xl mx-auto bg-gradient-to-r from-[#0e1a28] to-[#0b1622]">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-12 items-center text-xs md:text-sm leading-relaxed text-slate-300">
             {/* Left Column */}
             <div className="text-right font-bold space-y-6">
               <p>
-                My time at McCormick has been transformative, deeply impacting my well-being, 
-                ministerial focus, and the importance of building community.
-                My time at McCormick has been transformative, deeply impacting my well-being, 
-                ministerial focus, and the importance of building community.
+                Robert's time at McCormick has been deeply formative, shaping his pastoral
+                sensibilities, theological outlook, and commitment to community-centered
+                ministry. Theological study has strengthened his emphasis on prayer,
+                pastoral care, and education as pathways to holistic restoration.
               </p>
               <p>
-                My ministry evolved towards social work and advocacy for the migrant and refugee community.
-                My ministry evolved towards social work and advocacy for the migrant and refugee community.
+                Rooted in a childhood in a deprived Ghanaian village and inspired by his
+                mother Kate, Robert's vocation centers on youth empowerment, advocacy,
+                and ecological stewardship, together with hands-on ministry leadership.
               </p>
             </div>
 
-            {/* Middle Column: Ikigai Diagram */}
+            {/* Middle Column: Formation Diagram */}
             <div className="flex justify-center">
               <div className="relative w-90 h-90">
                 <Image 
-                  src="/ikigai-diagram.avif" 
-                  alt="Ikigai Diagram"
+                  src="/preaching-pictures/rbt2.PNG" 
+                  alt="Formation diagram"
                   width={320}
                   height={320}
                   className="object-contain"
@@ -65,14 +67,13 @@ export default function About() {
             {/* Right Column */}
             <div className="text-left space-y-6">
               <p className="font-bold text-white italic">
-                IKIGAI is a Japanese concept that describes the intersection of four key elements: what you love, 
-                what the world needs, what you can obtain, and what you are good at.
+                Core commitments: Prayer, Youth Empowerment, Education, Pastoral Care,
+                and Environmental Reclamation.
               </p>
               <p>
-                My mission is to serve migrant and Latin communities, providing them with spiritual 
-                and emotional support, defending their rights with compassion.
-                My mission is to serve migrant and Latin communities, providing them with spiritual 
-                and emotional support, defending their rights with compassion.
+                His mission is to serve migrant and Latin communities with practical
+                care and advocacy, while bringing strategic insight to environmental
+                stewardship and community restoration both in Ghana and wherever he serves.
               </p>
             </div>
           </div>
@@ -112,12 +113,12 @@ export default function About() {
 
                 <div className="text-slate-400 text-sm">
                   <p>
-                    <span className="text-white font-bold">In preaching</span>, my
-                    theological studies have helped me improve my approach, allowing me
-                    to address contemporary topics responsibly.
-                    <span className="text-white font-bold">In preaching</span>, my
-                    theological studies have helped me improve my approach, allowing me
-                    to address contemporary topics responsibly.
+                    <span className="text-white font-bold">In preaching</span>, Robert
+                    combines theological formation from McCormick with pastoral
+                    experience in Ghana and Chicago. His sermons emphasize prayer,
+                    pastoral care, youth formation, and social concern — shaped by
+                    roles such as pastor at Solid Rock Baptist Church and minister at
+                    Liberty Baptist Church of Chicago.
                   </p>
                 </div>
               </div>
@@ -140,12 +141,12 @@ export default function About() {
 
                 <div className="text-slate-400 text-sm">
                   <p>
-                    My experience in <span className="text-white font-bold">missions</span>{" "}
-                    has been crucial in my vocational development. I have worked in Guatemala,
-                    Honduras and India.
-                    My experience in <span className="text-white font-bold">missions</span>{" "}
-                    has been crucial in my vocational development. I have worked in Ghana,
-                    uk and kumasi-Ghana.
+                    Robert's <span className="text-white font-bold">missions</span> and
+                    ministry leadership began in Ghana — founding the Spiritlife Gospel
+                    Movement, serving under the Ghana Baptist Convention, and leading
+                    youth missions and prayer groups. His work centers on youth
+                    empowerment, education, and community restoration both in Ghana
+                    and in the United States.
                   </p>
                 </div>
               </div>
@@ -175,9 +176,11 @@ export default function About() {
 
                 <div className="text-slate-400 text-md">
                   <p>
-                    <span className="text-white font-bold">Music</span> has been another
-                    way I have responded to my vocation. Under the stage name
-                    MC ZBL, I have created songs like <em>Pure Grace</em>.
+                    <span className="text-white font-bold">Worship and prayer ministry</span>
+                    are central tools for healing and formation in Robert's work. He uses
+                    music, communal prayer, and youth organizing to foster recovery,
+                    spiritual growth, and community resilience, and integrates
+                    environmental stewardship into pastoral practice.
                   </p>
                 </div>
               </div>
