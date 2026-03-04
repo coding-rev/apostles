@@ -21,18 +21,18 @@ export default function Footer() {
             <div className="space-y-2 md:space-y-3 text-white text-xs md:text-sm">
               <p>
                 <a
-                  href="mailto:danielsotogonzalez@gmail.com"
+                  href="mailto:owusurobertjunior@gmail.com"
                   className="hover:text-blue-500 transition-colors"
                 >
-                  robberowusujnr@gmail.com
+                  owusurobertjunior@gmail.com
                 </a>
               </p>
               <p>
                 <a
-                  href="tel:+12194276761"
+                  href="tel:+1 (312) 774-3468"
                   className="hover:text-blue-500 transition-colors"
                 >
-                  +1 219 427 6761
+                  +1 (312) 774-3468
                 </a>
               </p>
             </div>
@@ -60,7 +60,7 @@ export default function Footer() {
 
         {/* Copyright */}
         <div className="border-t border-white-700 pt-6 md:pt-8 text-white-400 text-xs md:text-sm">
-          <p>© 2026 by Robbert Owusu Junior. Portfolio Site.</p>
+          <p>© 2026 by Robert Junior Owusu</p>
         </div>
       </div>
     </footer>

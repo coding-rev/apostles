@@ -12,7 +12,7 @@ import InstagramIcon from "@/components/icons/InstagramIcon"
 const artifacts = {
   "como-estudiar-la-biblia": {
     title: "Essay on 'How to Study the Bible' by Alicia Vargas - (LBPC)",
-    author: "Robert Owusu Junior",
+    author: "Robert Junior Owusu",
     date: "Mar 20, 2025",
     readTime: "8 min read",
     img: "/preaching-pictures/church 1.jpeg",
@@ -35,7 +35,7 @@ In conclusion, studying the Bible in a critical and contextualized way is essent
   },
   "teologia-latinx": {
     title: "Importance of Latinx Theology (TALL)",
-    author: "Robert Owusu Junior",
+    author: "Robert Junior Owusu",
     date: "Mar 15, 2025",
     readTime: "10 min read",
     img: "/preaching-pictures/church 17.jpeg",
@@ -60,7 +60,7 @@ Latinx Theology is an invitation to reimagine our ministerial commitment from th
   },
   "un-partido-de-barrio": {
     title: "'A Neighborhood Party' - Revised Vocational Declaration (PIF)",
-    author: "Robert Owusu Junior",
+    author: "Robert Junior Owusu",
     date: "Mar 10, 2025",
     readTime: "7 min read",
     img: "/preaching-pictures/church 3.jpeg",
@@ -84,7 +84,7 @@ This project is a testimony of my commitment to the communities I serve and a re
   },
   "espiritu-libertador": {
     title: "Review of 'The Liberating Spirit' by Eldin Villafañe - (TAHII)",
-    author: "Robert Owusu Junior",
+    author: "Robert Junior Owusu",
     date: "Mar 5, 2025",
     readTime: "9 min read",
     img: "/preaching-pictures/church 14.jpeg",
@@ -145,7 +145,7 @@ export default async function ArtifactDetail({ params }: { params: Promise<{ slu
           {/* Author Info */}
           <div className="flex items-center gap-3 mb-6">
             <div className="w-10 h-10 rounded-full bg-blue-600 overflow-hidden relative flex-shrink-0">
-              <Image src="/homepage/Bob_ori_1.png" alt="Robert Owusu Junior" fill className="object-cover" />
+              <Image src="/homepage/Bob_ori_1.png" alt="Robert Junior Owusu" fill className="object-cover" />
             </div>
             <div>
               <p className="font-semibold text-slate-900">{artifact.author}</p>

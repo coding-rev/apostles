@@ -8,8 +8,8 @@ const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Robert Owusu Junior | Religion & Ethics Educator",
-  description: "Portfolio of Robert Owusu Junior, Religion and Ethics Educator with Master of Arts in Ministry",
+  title: "Robert Junior Owusu | Religion & Ethics Educator",
+  description: "Portfolio of Robert Junior Owusu, Religion and Ethics Educator with Master of Arts in Ministry",
   // generator: "Pundit Studio",
 }
 

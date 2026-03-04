@@ -33,7 +33,7 @@ export default function HuellaAcademica() {
                   Professional & Academic Footprint
                 </h1>
                 <p className="mt-3 text-sm text-slate-300 max-w-3xl mx-auto">
-                  A summary of Robert Owusu Junior’s ministerial formation, academic work,
+                  A summary of Robert Junior Owusu’s ministerial formation, academic work,
                   and professional engagements — spanning youth organizing, pastoral leadership,
                   prayer ministry, and ecological stewardship in Ghana and the United States.
                 </p>
@@ -231,7 +231,7 @@ export default function HuellaAcademica() {
                       <div className="w-6 h-6 rounded-full bg-blue-500 overflow-hidden relative">
                          <Image src="/homepage/Bob_ori_1.png" alt="Author" fill className="object-cover" />
                       </div>
-                      <span className="text-[10px] text-slate-500 font-medium">Robert Owusu Junior</span>
+                      <span className="text-[10px] text-slate-500 font-medium">Robert Junior Owusu</span>
                     </div>
                     <h3 className="text-slate-900 font-bold text-sm leading-snug mb-3 group-hover:text-orange-600 transition-colors">
                       {post.title}

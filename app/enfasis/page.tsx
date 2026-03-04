@@ -11,7 +11,7 @@ export default function Enfasis() {
   // Update these paths to match the files in your /public folder
   const pdfArtifacts = [
     { 
-      title: "Biblical Foundations for Hospitality — Robert Owusu Junior", 
+      title: "Biblical Foundations for Hospitality — Robert Junior Owusu", 
       file: "/files/towards-environmental-recovery 1.pdf" 
     },
     { 

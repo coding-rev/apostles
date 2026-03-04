@@ -40,7 +40,7 @@ export default function MarcoProfessional() {
             <div className="space-y-6 order-2 md:order-1">
               <h2 className="text-3xl md:text-5xl font-semibold">Intellectual Formation</h2>
               <p className="text-slate-300 leading-relaxed text-base md:text-lg">
-                Robert Owusu Junior is a dedicated minister, serving his world through youth organizing and prayer ministry. 
+                Robert Junior Owusu is a dedicated minister, serving his world through youth organizing and prayer ministry. 
                 He is currently pursuing a Master of Divinity degree at McCormick Theological Seminary, where he is set to graduate in May 2026. 
                 His diverse educational background includes a Bachelor of Arts in Psychology and the Study of Religions from the University of Ghan...
               </p>
@@ -117,7 +117,7 @@ export default function MarcoProfessional() {
             {
               title: "Details of my \n Postgraduate",
               img: "/preaching-pictures/church 12.jpeg",
-              text: ["Robert Owusu Junior is currently pursuing a Master of Divinity degree at McCormick Theological Seminary.", "He is currently enrolled in the program.", "He is set to graduate in May 2026."]
+              text: ["Robert Junior Owusu is currently pursuing a Master of Divinity degree at McCormick Theological Seminary.", "He is currently enrolled in the program.", "He is set to graduate in May 2026."]
             }
           ].map((item, idx) => (
             <div 

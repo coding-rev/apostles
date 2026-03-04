@@ -10,7 +10,7 @@ export default function Home() {
   const [selectedCard, setSelectedCard] = useState<"bio" | "vision" | "mission" | null>(null)
 
   const bioText =
-    "Robert Owusu Junior is a dedicated minister and youth organizer pursuing a Master of Divinity at McCormick Theological Seminary (expected May 2026). Born in a deprived village in Ghana and inspired by his mother Kate, he holds a BA in Psychology and the Study of Religions from the University of Ghana and has served in leadership roles across Ghanaian Baptist ministries and in Chicago."
+    "Robert Junior Owusu is a dedicated minister and youth organizer pursuing a Master of Divinity at McCormick Theological Seminary (expected May 2026). Born in a deprived village in Ghana and inspired by his mother Kate, he holds a BA in Psychology and the Study of Religions from the University of Ghana and has served in leadership roles across Ghanaian Baptist ministries and in Chicago."
 
   const vissionText =
     "A future where young people and communities are restored to flourishing — spiritually, socially, and ecologically — through prayer, education, and committed Christian stewardship."
@@ -43,7 +43,7 @@ export default function Home() {
                 Religion and Ethics Educator | Master of  Master of Divinity in Ministry (MAM)
               </p>
               <h1 className="text-3xl md:text-6xl font-serif font-light leading-tight text-white">
-                Owusu JuniorRobert
+                Robert Junior Owusu
               </h1>
             </div>
           </div>

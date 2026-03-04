@@ -81,7 +81,7 @@ export default function BlogPage() {
                           <Image src="/homepage/Bob_ori_1.png" alt="Daniel Soto" fill className="object-cover" />
                         </div>
                         <div className="text-sm">
-                          <p className="font-semibold text-slate-900">Robert Owusu Junior</p>
+                          <p className="font-semibold text-slate-900">Robert Junior Owusu</p>
                           <p className="text-slate-500 text-xs">{post.date} · {post.readTime}</p>
                         </div>
                       </div>
