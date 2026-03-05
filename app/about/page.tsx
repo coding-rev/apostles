@@ -4,10 +4,10 @@ import Image from "next/image"
 
 export default function About() {
   return (
-    <div className="bg-[#0f172a] text-white min-h-screen flex flex-col font-sans">
+    <div className="bg-white text-slate-900 min-h-screen flex flex-col font-sans">
       <Header />
 
-      <main className="flex-1 bg-gradient-to-r from-[#0e1a28] to-[#0b1622]">
+      <main className="flex-1 bg-white">
         {/* 1. Hero Section with Background */}
         <section className="py-4 md:py-8 px-4 md:px-0">
           <div className="max-w-7xl mx-auto">
@@ -34,8 +34,8 @@ export default function About() {
         </section>
 
         {/* 2. Formation & Calling Section */}
-        <section className="py-12 md:py-20 px-4 md:px-6 max-w-7xl mx-auto bg-gradient-to-r from-[#0e1a28] to-[#0b1622]">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-12 items-center text-xs md:text-sm leading-relaxed text-slate-300">
+        <section className="py-12 md:py-20 px-4 md:px-6 max-w-7xl mx-auto bg-slate-50">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-12 items-center text-xs md:text-sm leading-relaxed text-slate-600">
             {/* Left Column */}
             <div className="text-right font-bold space-y-6">
               <p>
@@ -66,7 +66,7 @@ export default function About() {
 
             {/* Right Column */}
             <div className="text-left space-y-6">
-              <p className="font-bold text-white italic">
+              <p className="font-bold text-slate-900 italic">
                 Core commitments: Prayer, Youth Empowerment, Education, Pastoral Care,
                 and Environmental Reclamation.
               </p>

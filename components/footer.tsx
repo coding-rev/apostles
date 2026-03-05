@@ -9,7 +9,7 @@ import { YoutubeIcon } from "lucide-react"
 
 export default function Footer() {
   return (
-    <footer className="bg-gradient-to-r from-[#0e1a28] to-[#0b1622] px-4 py-8 md:py-16">
+    <footer className="bg-slate-900 px-4 py-8 md:py-16">
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 mb-8 md:mb-12">
           
@@ -59,7 +59,7 @@ export default function Footer() {
         </div>
 
         {/* Copyright */}
-        <div className="border-t border-white-700 pt-6 md:pt-8 text-white-400 text-xs md:text-sm">
+        <div className="border-t border-white-700 pt-6 md:pt-8 text-white text-xs md:text-sm">
           <p>© 2026 by Robert Junior Owusu</p>
         </div>
       </div>

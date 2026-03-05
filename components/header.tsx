@@ -16,7 +16,7 @@ export default function Header() {
   ]
 
   return (
-    <header className="bg-gradient-to-r from-[#0e1a28] to-[#0b1622] sticky top-0 z-40">
+    <header className="bg-slate-900 sticky top-0 z-40 border-b border-slate-900">
       <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-center relative">
         {/* Desktop Navigation */}
         <nav className="hidden md:flex items-center gap-10">
@@ -25,12 +25,12 @@ export default function Header() {
               key={item.href}
               href={item.href}
               className={`text-sm font-medium transition-colors duration-300 relative pb-1 ${
-                pathname === item.href ? "text-blue-500" : "text-slate-300 hover:text-blue-500"
+                pathname === item.href ? "text-blue-600" : "text-slate-600 hover:text-blue-600"
               }`}
             >
               {item.label}
               <span
-                className={`absolute bottom-0 left-0 h-0.5 bg-blue-500 transition-all duration-500 ${
+                className={`absolute bottom-0 left-0 h-0.5 bg-blue-600 transition-all duration-500 ${
                   pathname === item.href ? "w-full" : "w-0"
                 }`}
                 style={{

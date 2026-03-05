@@ -12,12 +12,12 @@ export default function HuellaAcademica() {
   const [hoveredCard2, setHoveredCard2] = useState<number | null>(null)
   const [selectedCard2, setSelectedCard2] = useState<number | null>(null)
   return (
-    <div className="bg-[#0f172a] text-white min-h-screen flex flex-col font-sans selection:bg-orange-500/30">
+    <div className="bg-white text-slate-900 min-h-screen flex flex-col font-sans selection:bg-orange-500/30">
       <Header />
 
       <main className="flex-1">
         {/* 1. Hero Section - Matching the Screenshot Style */}
-        <section className="bg-[#0f172a] pt-8 md:pt-12 pb-6 px-4">
+        <section className="bg-slate-100 pt-8 md:pt-12 pb-6 px-4">
           <div className="max-w-7xl mx-auto">
             <div className="relative h-[250px] md:h-[240px] w-full flex items-center justify-center overflow-hidden shadow-2xl">
               <Image 
@@ -45,10 +45,10 @@ export default function HuellaAcademica() {
         {/* 2. Experiencias de Aprendizaje Ministerial Section */}
         <section className="py-12 px-6 max-w-8xl mx-auto">
           <div className="mb-10">
-            <h2 className="text-xl uppercase tracking-[0.1em] text-white mb-4 font-semibold">
+            <h2 className="text-xl uppercase tracking-[0.1em] text-slate-900 mb-4 font-semibold">
               MINISTERIAL LEARNING EXPERIENCES
             </h2>
-            <p className="text-slate-300 leading-relaxed max-w-4xl text-sm md:text-base">
+            <p className="text-slate-500 leading-relaxed max-w-4xl text-sm md:text-base">
               Robert's vocational journey began in a small Ghanaian village and has grown through
               pastoral leadership, youth organizing, and educational ministry. His roles in the
               Ghana Baptist Convention, founding the Spiritlife Gospel Movement, and serving in
@@ -120,10 +120,10 @@ export default function HuellaAcademica() {
         {/* 3. Aprendizaje del Programa de Grado - Tall Vertical Grid */}
         <section className="py-10 px-6 max-w-8xl mx-auto">
           <div className="mb-10">
-            <h2 className="text-xl uppercase tracking-[0.2em] text-white mb-6 font-bold">
+            <h2 className="text-xl uppercase tracking-[0.2em] text-slate-900 mb-6 font-bold">
               ACADEMIC LEARNING & FORMATION
             </h2>
-            <p>
+            <p className="text-slate-500 leading-relaxed max-w-4xl text-sm md:text-base">
               Robert completed a BA in Psychology and the Study of Religions at the University of Ghana
               and is completing an M.Div. at McCormick Theological Seminary (expected May 2026).
               His coursework and projects have informed a practical theology oriented toward youth

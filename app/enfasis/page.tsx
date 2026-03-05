@@ -62,7 +62,7 @@ export default function Enfasis() {
   ];
 
   return (
-    <div className="bg-[#0f172a] text-white min-h-screen flex flex-col font-sans selection:bg-orange-500/30">
+    <div className="bg-white text-slate-900 min-h-screen flex flex-col font-sans selection:bg-orange-500/30">
       <Header />
 
       <main className="flex-1">
@@ -96,7 +96,7 @@ export default function Enfasis() {
               <h2 className="text-4xl md:text-6xl font-bold leading-tight">
                 Ministry Emphases
               </h2>
-              <div className="space-y-6 text-slate-300 leading-relaxed text-sm md:text-base">
+              <div className="space-y-6 text-slate-500 leading-relaxed text-sm md:text-base">
                 <p>
                   Robert centers his work on empowering young people, forming prayerful
                   communities, and equipping churches to welcome and support migrants.
@@ -104,7 +104,7 @@ export default function Enfasis() {
                   with hands-on leadership in Ghana and Chicago to develop sustainable
                   programs for education, accompaniment, and ecological reclamation.
                 </p>
-                <p className="italic text-slate-400">
+                <p className="italic text-slate-500">
                   Explore the resources to the right for practical guides, rights
                   information, volunteer pathways, and stories from the communities he serves.
                 </p>
@@ -147,7 +147,7 @@ export default function Enfasis() {
               draw on his background in Ghanaian ministry leadership, his role as Lead
               Educator at NYAP, and his ongoing pastoral work in Chicago.
             </p>
-            <p className="mt-4 text-slate-300">
+            <p className="mt-4 text-slate-600">
               Robert is completing an M.Div. at McCormick Theological Seminary (expected May 2026).
               His vocational background includes serving as pastor at Solid Rock Baptist Church
               (Dunkwa-Kyekyewere), President of the National Union of Baptist Students (NUBS-LEGON, 2013),
@@ -157,7 +157,7 @@ export default function Enfasis() {
             <div className="grid grid-cols-1 sm:grid-cols-4 lg:grid-cols-4 gap-8 mt-16">
               {pdfArtifacts.map((pdf, idx) => (
                 <div key={idx} className="flex flex-col items-center text-center group">
-                  <h3 className="text-sm font-bold mb-6 h-12 flex items-center justify-center text-slate-200">
+                  <h3 className="text-sm font-bold mb-6 h-12 flex items-center justify-center text-slate-800">
                     {pdf.title}
                   </h3>
                   
@@ -165,7 +165,7 @@ export default function Enfasis() {
                   <a 
                     href={pdf.file} 
                     download={`${pdf.title}.pdf`}
-                    className="relative w-16 h-20 bg-white rounded-sm shadow-xl flex flex-col items-center justify-center transition-all duration-300 group-hover:-translate-y-2 group-hover:shadow-orange-500/20"
+                    className="relative w-16 h-20 bg-slate-500 rounded-sm shadow-xl flex flex-col items-center justify-center transition-all duration-300 group-hover:-translate-y-2 group-hover:shadow-slate-900/20"
                   >
                     <div className="absolute top-0 right-0 w-0 h-0 border-t-[15px] border-t-[#111a2e] border-l-[15px] border-l-transparent"></div>
                     <div className="bg-red-600 text-white text-[9px] font-black px-1.5 py-0.5 rounded-sm mb-1 z-10">
@@ -179,7 +179,7 @@ export default function Enfasis() {
                   <a 
                     href={pdf.file} 
                     download={`${pdf.title}.pdf`}
-                    className="mt-6 text-[10px] font-bold uppercase tracking-[0.2em] text-slate-500 group-hover:text-orange-500 transition-colors"
+                    className="mt-6 text-[10px] font-bold uppercase tracking-[0.2em] text-slate-600 group-hover:text-orange-500 transition-colors"
                   >
                     Download
                   </a>

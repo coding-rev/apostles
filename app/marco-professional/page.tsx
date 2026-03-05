@@ -9,12 +9,12 @@ export default function MarcoProfessional() {
   const [hoveredCard, setHoveredCard] = useState<number | null>(null)
   const [selectedCard, setSelectedCard] = useState<number | null>(null)
   return (
-    <div className="bg-[#0f172a] text-white min-h-screen flex flex-col font-sans selection:bg-orange-500/30">
+    <div className="bg-white text-slate-900 min-h-screen flex flex-col font-sans selection:bg-orange-500/30">
       <Header />
 
       <main className="flex-1">
         {/* 1. Hero Section */}
-        <section className="bg-[#0f172a] pt-8 md:pt-12 pb-6 px-4">
+        <section className="bg-slate-100 pt-8 md:pt-12 pb-6 px-4">
           <div className="max-w-7xl mx-auto">
             <div className="relative h-[250px] md:h-[240px] w-full flex items-center justify-center overflow-hidden rounded-sm shadow-2xl">
               <Image 
@@ -39,13 +39,13 @@ export default function MarcoProfessional() {
           <div className="grid md:grid-cols-2 gap-8 md:gap-16 items-center">
             <div className="space-y-6 order-2 md:order-1">
               <h2 className="text-3xl md:text-5xl font-semibold">Intellectual Formation</h2>
-              <p className="text-slate-300 leading-relaxed text-base md:text-lg">
+              <p className="text-slate-600 leading-relaxed text-base md:text-lg">
                 Robert Junior Owusu is a dedicated minister, serving his world through youth organizing and prayer ministry. 
                 He is currently pursuing a Master of Divinity degree at McCormick Theological Seminary, where he is set to graduate in May 2026. 
                 His diverse educational background includes a Bachelor of Arts in Psychology and the Study of Religions from the University of Ghan...
               </p>
-              <button className="group text-slate-400 hover:text-blue-700 transition-colors text-sm uppercase tracking-widest flex items-center gap-2">
-                <span className="underline decoration-slate-600 group-hover:decoration-blue-700 transition-all">Show More</span>
+              <button className="group text-slate-500 hover:text-blue-700 transition-colors text-sm uppercase tracking-widest flex items-center gap-2">
+                <span className="underline decoration-slate-400 group-hover:decoration-blue-700 transition-all">Show More</span>
               </button>
             </div>
             <div className="relative h-[300px] md:h-[450px] rounded-sm overflow-hidden shadow-2xl order-1 md:order-2">
@@ -60,7 +60,7 @@ export default function MarcoProfessional() {
         </section>
 
         {/* 3. Formacion Vocacional */}
-        <section className="py-12 md:py-24 px-6 bg-[#111a2e]">
+        <section className="py-12 md:py-24 px-6 bg-slate-50">
           <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-8 md:gap-16 items-center">
             <div className="relative h-[300px] md:h-[450px] rounded-sm overflow-hidden shadow-2xl">
               <Image 
@@ -72,15 +72,15 @@ export default function MarcoProfessional() {
             </div>
             <div className="space-y-6">
               <h2 className="text-3xl md:text-5xl font-semibold">Vocational Training</h2>
-              <p className="text-slate-300 leading-relaxed text-base md:text-lg">
+              <p className="text-slate-600 leading-relaxed text-base md:text-lg">
                 Growing up in a deprived village in Ghana, Robert was inspired by his devout mother, Kate, to pursue a life of faith and service. 
                 His early experiences shaped his commitment to empower the youth in his community and beyond. Before relocating to Chicago, 
                 he played significant roles in various ministries under the Ghana Baptist Convention, including serving as a pastor at Solid Rock Baptist Church (Dunkwa-Kyekyewere), 
                 President of the National Union of Baptist Students (NUBS-LEGON, 2013), founder of the Spiritlife Gospel Movement (Nkoransa-Kumasi), and of several youth-oriented missions and prayer groups. 
                 Robert currently serves God’s people and is one of the ministers at Liberty Baptist Church of Chicago under the leadership and mentorship of Rev Andrew Hunt Jr. Robert .....
               </p>
-              <button className="group text-slate-400 hover:text-blue-700 transition-colors text-sm uppercase tracking-widest flex items-center gap-2">
-                <span className="underline decoration-slate-800 group-hover:decoration-blue-700 transition-all">Show More</span>
+              <button className="group text-slate-500 hover:text-blue-700 transition-colors text-sm uppercase tracking-widest flex items-center gap-2">
+                <span className="underline decoration-slate-400 group-hover:decoration-blue-700 transition-all">Show More</span>
               </button>
             </div>
           </div>
@@ -122,7 +122,7 @@ export default function MarcoProfessional() {
           ].map((item, idx) => (
             <div 
               key={idx} 
-              className="relative group overflow-hidden cursor-pointer bg-slate-700 border-b md:border-b-0 md:border-r border-slate-800 last:border-0 h-[500px] md:h-full transition-all duration-500"
+              className="relative group overflow-hidden cursor-pointer bg-slate-100 border-b md:border-b-0 md:border-r border-slate-200 last:border-0 h-[500px] md:h-full transition-all duration-500"
               onMouseEnter={() => setHoveredCard(idx)}
               onMouseLeave={() => setHoveredCard(null)}
               onClick={() => setSelectedCard(selectedCard === idx ? null : idx)}
