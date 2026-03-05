@@ -118,7 +118,7 @@ export default function Enfasis() {
                   <Link key={i} href={link.url} className={`relative ${link.size} w-full block overflow-hidden group shadow-lg`}>
                     <Image src={link.img} alt={link.label} fill className="object-cover transition-transform duration-500 group-hover:scale-110" />
                     <div className="absolute inset-0 bg-black/40 duration-300 flex items-end p-4 z-10">
-                      <p className="text-[10px] font-bold leading-tight uppercase tracking-wider">{link.label}</p>
+                      <p className="text-[10px] font-bold leading-tight uppercase tracking-wider text-slate-200">{link.label}</p>
                     </div>
                   </Link>
                 ))}
@@ -128,7 +128,7 @@ export default function Enfasis() {
                   <Link key={i} href={link.url} className={`relative ${link.size} w-full block  overflow-hidden group shadow-lg`}>
                     <Image src={link.img} alt={link.label} fill className="object-cover transition-transform duration-500 group-hover:scale-110" />
                     <div className="absolute inset-0 bg-black/40 duration-300 flex items-end p-4 z-10">
-                      <p className="text-[10px] font-bold leading-tight uppercase tracking-wider">{link.label}</p>
+                      <p className="text-[10px] font-bold leading-tight uppercase tracking-wider text-slate-200">{link.label}</p>
                     </div>
                   </Link>
                 ))}
