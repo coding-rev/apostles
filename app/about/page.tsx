@@ -38,13 +38,13 @@ export default function About() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-12 items-center text-xs md:text-sm leading-relaxed text-slate-600">
             {/* Left Column */}
             <div className="text-right font-bold space-y-6">
-              <p>
+              <p className = "text-slate-900 italic">
                 Robert's time at McCormick has been deeply formative, shaping his pastoral
                 sensibilities, theological outlook, and commitment to community-centered
                 ministry. Theological study has strengthened his emphasis on prayer,
                 pastoral care, and education as pathways to holistic restoration.
               </p>
-              <p>
+              <p className="text-slate-900 italic">
                 Rooted in a childhood in a deprived Ghanaian village and inspired by his
                 mother Kate, Robert's vocation centers on youth empowerment, advocacy,
                 and ecological stewardship, together with hands-on ministry leadership.
@@ -65,12 +65,12 @@ export default function About() {
             </div>
 
             {/* Right Column */}
-            <div className="text-left space-y-6">
-              <p className="font-bold text-slate-900 italic">
-                Core commitments: Prayer, Youth Empowerment, Education, Pastoral Care,
+            <div className=" font-bold text-left space-y-6">
+                  <p className="text-slate-900 italic">
+                    Core commitments: Prayer, Youth Empowerment, Education, Pastoral Care,
                 and Environmental Reclamation.
               </p>
-              <p>
+              <p className=" text-slate-900 italic">
                 His mission is to serve migrant and Latin communities with practical
                 care and advocacy, while bringing strategic insight to environmental
                 stewardship and community restoration both in Ghana and wherever he serves.
@@ -80,9 +80,9 @@ export default function About() {
         </section>
 
         {/* 3. Vocation Video Grid Section */}
-        <section className="py-6 bg-gradient-to-r from-[#0e1a28] to-[#0b1622] px-4 md:px-6">
+        <section className="py-6 bg-white gradient-to-r from-[#0e1a28] to-[#0b1622] px-4 md:px-6">
           <div className="max-w-7xl mx-auto">
-            <h2 className="text-2xl md:text-4xl lg:text-5xl font-bold text-center mb-8 md:mb-16 text-slate-500">
+            <h2 className="text-2xl md:text-4xl lg:text-5xl font-bold text-center mb-8 md:mb-16 text-slate-900">
               Ways I’ve Responded to My calling
             </h2>
 
@@ -111,9 +111,9 @@ export default function About() {
                   ))}
                 </div>
 
-                <div className="text-slate-400 text-sm">
+                <div className="text-slate-600 text-sm">
                   <p>
-                    <span className="text-white font-bold">In preaching</span>, Robert
+                    <span className="text-slate-900 font-bold">In preaching</span>, Robert
                     combines theological formation from McCormick with pastoral
                     experience in Ghana and Chicago. His sermons emphasize prayer,
                     pastoral care, youth formation, and social concern — shaped by
@@ -139,9 +139,9 @@ export default function About() {
                   )}
                 </div>
 
-                <div className="text-slate-400 text-sm">
+                <div className="text-slate-600 text-sm">
                   <p>
-                    Robert's <span className="text-white font-bold">missions</span> and
+                    Robert's <span className="text-slate-900 font-bold">missions</span> and
                     ministry leadership began in Ghana — founding the Spiritlife Gospel
                     Movement, serving under the Ghana Baptist Convention, and leading
                     youth missions and prayer groups. His work centers on youth
@@ -174,9 +174,9 @@ export default function About() {
                   ))}
                 </div>
 
-                <div className="text-slate-400 text-md">
+                <div className="text-slate-600 text-md">
                   <p>
-                    <span className="text-white font-bold">Worship and prayer ministry</span>
+                    <span className="text-slate-900 font-bold">Worship and prayer ministry</span>
                     are central tools for healing and formation in Robert's work. He uses
                     music, communal prayer, and youth organizing to foster recovery,
                     spiritual growth, and community resilience, and integrates
