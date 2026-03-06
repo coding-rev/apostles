@@ -40,7 +40,7 @@ export default function Home() {
             {/* Text – left, overlapping image */}
             <div className="relative z-20 max-w-xl pt-0 md:pt-28">
               <p className="text-slate-600 text-xs md:text-sm mb-4 md:mb-6">
-                Religion and Ethics Educator | Master of  Master of Divinity in Ministry (MAM)
+                Master of Divinity in Ministry (MDIV)
               </p>
               <h1 className="text-3xl md:text-6xl font-serif font-light leading-tight text-slate-900">
                 Robert Junior Owusu
@@ -53,9 +53,9 @@ export default function Home() {
         <section className="bg-slate-50 py-12 md:py-20 px-4">
           <div className="max-w-6xl mx-auto">
             <p className="text-xl md:text-4xl text-slate-900 leading-relaxed mb-6 md:mb-8 font-light">
-             " If you are a theologian, you truly pray.  If you truly pray, you are a theologian."
+             "If you are a theologian, you truly pray.  If you truly pray, you are a theologian." - Evagrius Ponticus
             </p>
-            <p className="text-slate-600 text-sm md:text-base">Evagrius Ponticus</p>
+            <p className="text-slate-600 text-sm md:text-base">"...but they that seek the LORD shall not lack any good thing" - Psalm 34:10</p>
           </div>
         </section>
 
@@ -169,7 +169,7 @@ export default function Home() {
               Communities<br />of Practice
             </h2>
             <p className="text-slate-600 text-xs md:text-sm leading-relaxed max-w-xs">
-              These communities shape and sustain Robert's ministry — youth organizing,
+              These communities shape and sustain Robert's ministry youth organizing,
               prayer ministry, pastoral leadership, and ecological stewardship. He serves,
               learns, and partners with them to bring practical care, education, and hope.
             </p>
@@ -177,40 +177,38 @@ export default function Home() {
 
           {/* Harbor */}
           <div className="col-span-1">
-            <div className="mb-4 md:mb-6 bg-slate-700 p-4 rounded-sm shadow-lg items-center flex justify-center">
-              <Image src="/pensa.png" alt="Harbor" width={140} height={60} className="object-contain"
+            <div className="mb-4 md:mb-6 bg-slate-400 p-4 rounded-sm shadow-lg items-center flex justify-center">
+              <Image src="/nubs-legon.png" alt="Harbor" width={220} height={10} className="object-contain"
               />
             </div>
             <p className="text-slate-600 text-xs md:text-sm leading-relaxed">
-              Congregated here since 2017, serving across Media, Missions, Education,
-              and Preaching. This community has been central to his pastoral and youth
+              Congregated here since 2009, serving across Prayer, Missions, Education,
+              Youth Organizing and Preaching. <br></br>This community has been central to his pastoral and youth
               work, providing ongoing opportunities for formation and service.
             </p>
           </div>
 
           {/* National Youth Advocate Program */}
           <div className="col-span-1">
-            <div className="mb-4 md:mb-6 bg-slate-700 p-4 rounded-sm shadow-lg">
-              <Image src="/nyap-logo.avif" alt="National Youth Advocate Program" width={180} height={60} className="object-contain"
+            <div className="mb-4 md:mb-6 bg-slate-700 p-4 rounded-sm shadow-lg bg-white">
+              <Image src="/liberty-logo.png" alt="National Youth Advocate Program" width={120} height={60} className="object-contain"
               />
             </div>
             <p className="text-slate-600 text-xs md:text-sm leading-relaxed">
-              Lead Educator since 2020 in the La Jornada Program, serving unaccompanied
-              children and young people. His work here centers on education, care, and
-              creating safe pathways for vulnerable youth.
+              Served as an intern and now a minister of the gospel, under the leader of Rev. Andrew Hunt Jnr
+              since 2024
             </p>
           </div>
 
           {/* Welcome Network */}
           <div className="col-span-1">
-            <div className=" mb-4 md:mb-6 bg-slate-300 p-4 rounded-sm shadow-lg center flex items-center justify-center">
-              <Image src="/new-alliances.webp" alt="The Welcome Network" width={160} height={60} className="object-contain"
+            <div className=" mb-4 md:mb-6 bg-slate-300 bg-white p-4 rounded-sm shadow-lg center flex items-center justify-center">
+              <Image src="/mccormick-logo.png" alt="The Welcome Network" width={120} height={60} className="object-contain"
               />
             </div>
             <p className="text-slate-600 text-xs md:text-sm leading-relaxed">
-              Internship since 2024 as Coordinator of New Alliances, connecting churches,
-              community partners, and newcomers to practical services and integration
-              supports — work that complements his commitment to accompaniment and care.
+              Schooled here since 2023 to present with a focus on environmental leadership in
+              ministry.
             </p>
           </div>
         </div>

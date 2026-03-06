@@ -21,6 +21,14 @@ export default function Footer() {
             <div className="space-y-2 md:space-y-3 text-white text-xs md:text-sm">
               <p>
                 <a
+                  href="mailto:robertowusu@go.mccormick.edu"
+                  className="hover:text-blue-500 transition-colors"
+                >
+                  robertowusu@go.mccormick.edu
+                </a>
+              </p>
+              <p>
+                <a
                   href="mailto:owusurobertjunior@gmail.com"
                   className="hover:text-blue-500 transition-colors"
                 >
@@ -40,19 +48,13 @@ export default function Footer() {
 
           {/* Social Icons */}
           <div className="flex justify-center md:justify-center items-start gap-4 md:gap-6 text-white">
-            <a href="#" aria-label="TikTok" className="hover:text-blue-500 transition-colors">
-              <TikTokIcon className="w-9 h-9" />
-            </a>
-            <a href="https://www.youtube.com/@libertybaptistchurchofchicago" aria-label="Youtube" className="hover:text-blue-500 transition-colors">
+            <a href="https://www.youtube.com/@libertybaptistchurchofchicago" target="__blank" aria-label="Youtube" className="hover:text-blue-500 transition-colors">
               <YoutubeIcon className="w-8 h-8" />
             </a>
-            <a href="#" aria-label="Facebook" className="hover:text-blue-500 transition-colors">
+            <a href="https://www.facebook.com/robert.owusujunior" target="__blank" aria-label="Facebook" className="hover:text-blue-500 transition-colors">
               <FacebookIcon className="w-8 h-8" />
             </a>
-            <a href="#" aria-label="X" className="hover:text-slate-300 transition-colors">
-              <XIcon className="w-8 h-8" />
-            </a>
-            <a href="#" aria-label="LinkedIn" className="hover:text-blue-500 transition-colors">
+            <a href="https://www.linkedin.com/in/robertjuniorowusu/" target="__blank" aria-label="LinkedIn" className="hover:text-blue-500 transition-colors">
               <LinkedInIcon className="w-8 h-8" />
             </a>
           </div>

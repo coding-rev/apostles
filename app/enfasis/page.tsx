@@ -11,20 +11,20 @@ export default function Enfasis() {
   // Update these paths to match the files in your /public folder
   const pdfArtifacts = [
     { 
-      title: "Biblical Foundations for Hospitality — Robert Junior Owusu", 
-      file: "/files/towards-environmental-recovery 1.pdf" 
-    },
-    { 
-      title: "Theology of Migration: Reflections and Practice", 
+      title: "The Ghanaian Context of Ecological Crisis", 
       file: "/files/towards-environmental-recovery 2.pdf" 
     },
     { 
-      title: "Churches & the Migration Crisis — Part 1", 
+      title: "The Urgency of Creation Care", 
       file: "/files/towards-environmental-recovery 3.pdf" 
     },
     { 
-      title: "Churches & the Migration Crisis — Part 2", 
+      title: "Ecological Hope Inspired by Eschatological reflection", 
       file: "/files/towards-environmental-recovery 4.pdf" 
+    },
+    { 
+      title: "Vocational Statment", 
+      file: "/files/revise-pdf.docx" 
     },
   ];
 
@@ -36,25 +36,25 @@ export default function Enfasis() {
       size: "h-85"
     },
     { 
-      label: "Know Your Rights (migrants)", 
+      label: "Preaching & Prayer Ministry", 
       img: "/preaching-pictures/church 17.jpeg", 
       url: "/blog/derechos-migrante",
       size: "h-68"
     },
     { 
-      label: "Hospitality & Welcome Practices", 
+      label: "Community Engagement", 
       img: "/preaching-pictures/com.jpeg", 
       url: "/huella-academica",
       size: "h-58"
     },
     { 
-      label: "Volunteer & Partnership", 
+      label: "Worship & Prayer", 
       img: "/preaching-pictures/church 1.jpeg", 
       url: "/contact",
       size: "h-58"
     },
     { 
-      label: "Stories & Testimonies", 
+      label: "Youth Empowerment", 
       img: "/preaching-pictures/church 19.jpeg", 
       url: "/blog",
       size: "h-56"
@@ -94,19 +94,18 @@ export default function Enfasis() {
             {/* Left Content Column */}
             <div className="space-y-8">
               <h2 className="text-4xl md:text-6xl font-bold leading-tight">
-                Ministry Emphases
+                Ministry Emphasis
               </h2>
               <div className="space-y-6 text-slate-500 leading-relaxed text-sm md:text-base">
                 <p>
                   Robert centers his work on empowering young people, forming prayerful
-                  communities, and equipping churches to welcome and support migrants.
+                  communities.
                   Trained in theology and pastoral ministry, he combines academic study
                   with hands-on leadership in Ghana and Chicago to develop sustainable
                   programs for education, accompaniment, and ecological reclamation.
                 </p>
                 <p className="italic text-slate-500">
-                  Explore the resources to the right for practical guides, rights
-                  information, volunteer pathways, and stories from the communities he serves.
+                  
                 </p>
               </div>
             </div>
@@ -143,9 +142,8 @@ export default function Enfasis() {
             <h2 className="text-4xl md:text-6xl font-bold mb-8 italic font-serif">Selected Writings & Reflections</h2>
             <p>
               These writings and resources reflect Robert's work at the intersection of
-              theology, pastoral care, and advocacy for migrants and young people. They
-              draw on his background in Ghanaian ministry leadership, his role as Lead
-              Educator at NYAP, and his ongoing pastoral work in Chicago.
+              theology and ecological care. They
+              draw on his background in Ghanaian ministry leadership.
             </p>
             <p className="mt-4 text-slate-600">
               Robert is completing an M.Div. at McCormick Theological Seminary (expected May 2026).

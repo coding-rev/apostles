@@ -42,11 +42,8 @@ export default function MarcoProfessional() {
               <p className="text-slate-600 leading-relaxed text-base md:text-lg">
                 Robert Junior Owusu is a dedicated minister, serving his world through youth organizing and prayer ministry. 
                 He is currently pursuing a Master of Divinity degree at McCormick Theological Seminary, where he is set to graduate in May 2026. 
-                His diverse educational background includes a Bachelor of Arts in Psychology and the Study of Religions from the University of Ghan...
+                His diverse educational background includes a Bachelor of Arts in Psychology and the Study of Religions from the University of Ghana.
               </p>
-              <button className="group text-slate-500 hover:text-blue-700 transition-colors text-sm uppercase tracking-widest flex items-center gap-2">
-                <span className="underline decoration-slate-400 group-hover:decoration-blue-700 transition-all">Show More</span>
-              </button>
             </div>
             <div className="relative h-[300px] md:h-[450px] rounded-sm overflow-hidden shadow-2xl order-1 md:order-2">
               <Image 
@@ -77,11 +74,9 @@ export default function MarcoProfessional() {
                 His early experiences shaped his commitment to empower the youth in his community and beyond. Before relocating to Chicago, 
                 he played significant roles in various ministries under the Ghana Baptist Convention, including serving as a pastor at Solid Rock Baptist Church (Dunkwa-Kyekyewere), 
                 President of the National Union of Baptist Students (NUBS-LEGON, 2013), founder of the Spiritlife Gospel Movement (Nkoransa-Kumasi), and of several youth-oriented missions and prayer groups. 
-                Robert currently serves God’s people and is one of the ministers at Liberty Baptist Church of Chicago under the leadership and mentorship of Rev Andrew Hunt Jr. Robert .....
+                He also served as an itenerate preacher/coach for several youth ministries.
+                Robert currently serves God’s people and is one of the ministers at Liberty Baptist Church of Chicago under the leadership and mentorship of Rev Andrew Hunt Jr.
               </p>
-              <button className="group text-slate-500 hover:text-blue-700 transition-colors text-sm uppercase tracking-widest flex items-center gap-2">
-                <span className="underline decoration-slate-400 group-hover:decoration-blue-700 transition-all">Show More</span>
-              </button>
             </div>
           </div>
         </section>
@@ -105,19 +100,19 @@ export default function MarcoProfessional() {
           
           {[
             {
-              title: "Internships and \n Practices",
-              img: "/preaching-pictures/church 15.jpeg",
-              text: ["Before relocating to Chicago, he played significant roles in various ministries under the Ghana Baptist Convention.", "He served as a pastor at Solid Rock Baptist Church (Dunkwa-Kyekyewere), President of the National Union of Baptist Students (NUBS-LEGON, 2013), and founder of the Spiritlife Gospel Movement (Nkoransa-Kumasi).", "He also established several youth-oriented missions and prayer groups.", "Robert currently serves God’s people and is one of the ministers at Liberty Baptist Church of Chicago under the leadership and mentorship of Rev Andrew Hunt Jr."]
+              title: "Mccormick Theological Seminary",
+              img: "https://images.squarespace-cdn.com/content/v1/5fd4065a674bc6778f3da855/e70478c2-cb60-4d28-b994-a81ff9b9f1d9/MTS_2024_JoshuaTaylor_BuildingShots-21.jpg",
+              text: ["Masters of Divinity (MDiv)"]
             },
             {
-              title: "Highlights of \n Undergraduate Studies",
-              img: "/preaching-pictures/church 1.jpeg",
-              text: ["His diverse educational background includes a Bachelor of Arts in Psychology.", "He also studied the Study of Religions.", "He obtained these qualifications from the University of Ghana."]
+              title: "University of Ghana, Legon",
+              img: "/ug-logo.jpg",
+              text: ["Bachelor of Arts (BA) in Psychology and Study of Religions"]
             },
             {
-              title: "Details of my \n Postgraduate",
-              img: "/preaching-pictures/church 12.jpeg",
-              text: ["Robert Junior Owusu is currently pursuing a Master of Divinity degree at McCormick Theological Seminary.", "He is currently enrolled in the program.", "He is set to graduate in May 2026."]
+              title: "Adventist Senior High School, Bantama, Ghana",
+              img: "/adventist-logo.jpeg",
+              text: ["Read Business"]
             }
           ].map((item, idx) => (
             <div 

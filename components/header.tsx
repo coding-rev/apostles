@@ -13,6 +13,7 @@ export default function Header() {
     { href: "/marco-professional", label: "Professional Framework" },
     { href: "/huella-academica", label: "Academic Footprint" },
     { href: "/enfasis", label: "Academic Emphasis" },
+    { href: "/mccormick-exp", label: "McCormick Experience" },
   ]
 
   return (
@@ -25,12 +26,12 @@ export default function Header() {
               key={item.href}
               href={item.href}
               className={`text-sm font-medium transition-colors duration-300 relative pb-1 ${
-                pathname === item.href ? "text-blue-600" : "text-slate-600 hover:text-blue-600"
+                pathname === item.href ? "text-white" : "text-slate-600 hover:text-white"
               }`}
             >
               {item.label}
               <span
-                className={`absolute bottom-0 left-0 h-0.5 bg-blue-600 transition-all duration-500 ${
+                className={`absolute bottom-0 left-0 h-0.5 bg-white transition-all duration-500 ${
                   pathname === item.href ? "w-full" : "w-0"
                 }`}
                 style={{

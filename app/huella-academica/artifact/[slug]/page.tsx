@@ -262,34 +262,10 @@ export default async function ArtifactDetail({ params }: { params: Promise<{ slu
                         <p className="text-slate-500 text-xs mb-4">
                           {post.date}
                         </p>
-                        <div className="pt-4 border-t border-slate-200 flex gap-4 text-slate-500 text-xs">
-                          <span>👁 {post.stats.views}</span>
-                          <span>💬 {post.stats.comments}</span>
-                        </div>
                       </div>
                     </div>
                   </Link>
                 ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Comments Section */}
-        <section className="max-w-3xl mx-auto px-4 pb-16">
-          <h2 className="text-2xl font-bold text-slate-900 mb-8">Comments</h2>
-          <div className="border border-slate-200 rounded-lg p-6">
-            <textarea
-              placeholder="Share a comment..."
-              className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 resize-none"
-              rows={4}
-            />
-            <div className="mt-4 flex justify-end gap-3">
-              <button className="px-6 py-2 text-slate-600 hover:text-slate-900 text-sm">
-                Cancel
-              </button>
-              <button className="px-6 py-2 bg-slate-900 text-white rounded-lg hover:bg-slate-800 transition-colors text-sm">
-                Post Comment
-              </button>
             </div>
           </div>
         </section>

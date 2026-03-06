@@ -46,8 +46,7 @@ export default function About() {
               </p>
               <p className="text-slate-900 italic">
                 Rooted in a childhood in a deprived Ghanaian village and inspired by his
-                mother Kate, Robert's vocation centers on youth empowerment, advocacy,
-                and ecological stewardship, together with hands-on ministry leadership.
+                mother Kate.
               </p>
             </div>
 
@@ -66,14 +65,16 @@ export default function About() {
 
             {/* Right Column */}
             <div className=" font-bold text-left space-y-6">
+              <p className="text-slate-900 italic">
+                Robert's vocation centers on youth empowerment, advocacy,
+                and ecological stewardship, together with hands-on ministry leadership.
+              </p>
                   <p className="text-slate-900 italic">
                     Core commitments: Prayer, Youth Empowerment, Education, Pastoral Care,
                 and Environmental Reclamation.
               </p>
               <p className=" text-slate-900 italic">
-                His mission is to serve migrant and Latin communities with practical
-                care and advocacy, while bringing strategic insight to environmental
-                stewardship and community restoration both in Ghana and wherever he serves.
+                
               </p>
             </div>
           </div>
