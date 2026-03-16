@@ -15,6 +15,7 @@ export default function MobileNav() {
     { href: "/professional", label: "Professional Framework" },
     { href: "/footprint", label: "Academic Footprint" },
     { href: "/emphasis", label: "Academic Emphasis" },
+    { href: "/mccormick-exp", label: "McCormick Experience" }
   ]
 
   return (
