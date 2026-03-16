@@ -10,9 +10,9 @@ export default function Header() {
   const navItems = [
     { href: "/", label: "Home" },
     { href: "/about", label: "About Me" },
-    { href: "/marco-professional", label: "Professional Framework" },
-    { href: "/huella-academica", label: "Academic Footprint" },
-    { href: "/enfasis", label: "Academic Emphasis" },
+    { href: "/professional", label: "Professional Framework" },
+    { href: "/footprint", label: "Academic Footprint" },
+    { href: "/emphasis", label: "Academic Emphasis" },
     { href: "/mccormick-exp", label: "McCormick Experience" },
   ]
 

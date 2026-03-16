@@ -30,7 +30,7 @@ export default function HuellaAcademica() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent z-10" />
               <div className="relative z-20 text-center px-4">
                 <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-white">
-                  Professional & Academic Footprint
+                  Academic Footprint
                 </h1>
                 <p className="mt-3 text-sm text-slate-300 max-w-3xl mx-auto">
                   A summary of Robert Junior Owusu’s ministerial formation, academic work,
@@ -59,13 +59,13 @@ export default function HuellaAcademica() {
           <div className="grid grid-cols-1 md:grid-cols-3 h-auto md:h-[500px] gap-0 overflow-hidden shadow-2xl">
             {[
               {
-                title: "Youth Organizer\n& Deacon",
+                title: "Youth Organizer",
                 img: "/preaching-pictures/church 5.jpeg",
                 text: "Leadership in student and youth ministry, founding prayer groups, and organizing programs for young people."
               },
               {
                 title: "Conference Panelist",
-                img: "/preaching-pictures/com.jpeg",
+                img: "/lady-discussion.jpeg",
                 text: "Presented on theology, migration, and ecological justice at academic and community forums."
               },
               {
@@ -119,7 +119,7 @@ export default function HuellaAcademica() {
 
         {/* 3. Aprendizaje del Programa de Grado - Tall Vertical Grid */}
         <section className="py-10 px-6 max-w-8xl mx-auto">
-          <div className="mb-10">
+          <div className="mb-1">
             <h2 className="text-xl uppercase tracking-[0.2em] text-slate-900 mb-6 font-bold">
               ACADEMIC LEARNING & FORMATION
             </h2>
@@ -132,94 +132,36 @@ export default function HuellaAcademica() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 h-auto md:h-[700px]">
-            {[
-              { title: "Reading the Bible from a Cultural Perspective", img: "/preaching-pictures/church 3.jpeg", text: "Hermeneutical analysis attentive to context and community." },
-              { title: "Latinx Theology & Migration", img: "/preaching-pictures/church 4.jpeg", text: "Theological responses to migration and the experiences of Latinx communities." },
-              { title: "Integration Project (PIF)", img: "/preaching-pictures/church 15.jpeg", text: "Project integrating faith practice, pastoral care, and community initiatives." },
-              { title: "History of Theology II", img: "/preaching-pictures/church 18.jpeg", text: "Critical study of ecclesial movements and their social impacts." }
-            ].map((item, idx) => (
-              <div 
-                key={idx} 
-                className="relative group overflow-hidden cursor-pointer h-[500px] md:h-full transition-all duration-500"
-                onMouseEnter={() => setHoveredCard2(idx)}
-                onMouseLeave={() => setHoveredCard2(null)}
-                onClick={() => setSelectedCard2(selectedCard2 === idx ? null : idx)}
-              >
-                {/* Background Image */}
-                <Image 
-                  src={item.img} 
-                  alt={item.title} 
-                  fill 
-                  className={`object-cover transition-all duration-700 group-hover:scale-110 ${
-                    hoveredCard2 === idx || selectedCard2 === idx || hoveredCard2 === null ? "group-hover:opacity-0" : ""
-                  }`}
-                />
-                <div className={`absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent z-10 transition-opacity duration-500 ${hoveredCard2 === idx || selectedCard2 === idx ? "opacity-0" : "group-hover:opacity-0"}`} />
-                
-                {/* Hover State: Orange BG + Text */}
-                <div className={`absolute inset-0 z-20 transition-all duration-500 flex flex-col justify-center p-8 text-center ${
-                  hoveredCard2 === idx || selectedCard2 === idx ? "bg-orange-600 opacity-100" : "bg-orange-600 opacity-0 group-hover:opacity-100"
-                }`}>
-                  <p className={`text-white text-sm mb-6 transition-transform duration-500 ${
-                    hoveredCard2 === idx || selectedCard2 === idx ? "translate-y-0" : "translate-y-4 group-hover:translate-y-0"
-                  }`}>
-                    {item.text}
-                  </p>
-                  <h3 className="text-2xl font-serif italic text-white leading-tight underline decoration-white/30 underline-offset-8">
-                    {item.title}
-                  </h3>
-                </div>
-
-                {/* Initial Title */}
-                <div className={`absolute bottom-12 left-6 right-6 z-15 transition-opacity duration-300 text-center ${hoveredCard2 === idx || selectedCard2 === idx ? "opacity-0" : "group-hover:opacity-0"}`}>
-                  <h3 className="text-2xl font-serif italic text-white leading-tight underline decoration-white/30 underline-offset-8">
-                    {item.title}
-                  </h3>
-                </div>
-              </div>
-            ))}
-          </div>
+          
+          
         </section>
 
         {/* 4. Blog/Research Artifacts Cards */}
         <section className="py-20 px-6 max-w-8xl mx-auto">
           <div className="mb-10 flex justify-between items-center">
             <h2 className="text-2xl font-bold text-white">Artifacts & Research</h2>
-            <Link href="/huella-academica/blog" className="text-blue-500 hover:text-blue-400 transition-colors text-sm">
+            <Link href="/footprint/blog" className="text-blue-500 hover:text-blue-400 transition-colors text-sm">
               View All
             </Link>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               {
-                slug: "como-estudiar-la-biblia",
-                img : "/preaching-pictures/church 2.jpeg",
-                title: "Essay on 'How to Study the Bible' by Alicia Vargas - (LBPC)",
-                desc: "Given the extreme socialization of the Bible, by which its message has been dehumanized and...",
+                slug: "be-wise-nuggets",
+                img : "/persistent-prayer.jpg",
+                title: "Could Prayer Be the Believer’s End-Time Survival Strategy?",
+                desc: "In uncertain times, believers often ask: How should we live faithfully in a troubled world? One answer repeatedly echoed in Scripture is prayer. The Lord Jesus Himself modeled a life centered on communion with God, rising early to pray as recorded in Gospel of Mark 1:35. His disciples...",
                 stats: { views: 5, comments: 0 }
               },
               {
-                slug: "teologia-latinx",
-                img : "/preaching-pictures/church 20.jpeg",
-                title: "Importance of Latinx Theology (TALL)",
-                desc: "In the framework of our studies on Latinx theology, we have studied migrations towards...",
-                stats: { views: 7, comments: 0 }
-              },
-              {
-                slug: "un-partido-de-barrio",
-                title: "'A Neighborhood Party' - Revised Vocational Declaration (PIF)",
-                desc: "Knowing different visions about what the Bible, vocation, baptism and Eucharist have for...",
-                stats: { views: 7, comments: 0 }
-              },
-              {
-                slug: "espiritu-libertador",
-                title: "Review of \"The Liberating Spirit\" by Eldin Villafañe - (TAHII)",
-                desc: "INTRODUCTION In the framework of our studies on the history of Christianity and its development...",
+                slug: "embracing-stewardship",
+                img : "/environmental.jpg",
+                title: "Embracing Stewardship: A Call to Action for Environmental Care in Ghana",
+                desc: "Many of us are familiar with the biblical call to 'dominate the earth,' but do we truly understand what that means? Instead of seeing dominion as a license for exploitation, it should be viewed as a profound responsibility to nurture and protect the environment.  What if our dominion over the earth is, in fact, a call to stewardship?  This perspective shifts our focus from exploitation to...",
                 stats: { views: 5, comments: 0 }
               }
             ].map((post, idx) => (
-              <Link key={idx} href={`/huella-academica/artifact/${post.slug}`}>
+              <Link key={idx} href={`/footprint/artifact/${post.slug}`}>
                 <div className="bg-white group cursor-pointer overflow-hidden flex flex-col h-full hover:shadow-xl transition-shadow duration-300">
                   {post.img && (
                     <div className="relative h-48 w-full bg-slate-100 overflow-hidden">
@@ -239,13 +181,13 @@ export default function HuellaAcademica() {
                     <p className="text-slate-600 text-[11px] leading-relaxed mb-6 line-clamp-3">
                       {post.desc}
                     </p>
-                    <div className="mt-auto pt-4 border-t border-black-100 flex justify-between items-center text-slate-400 text-[15px]">
+                    {/* <div className="mt-auto pt-4 border-t border-black-100 flex justify-between items-center text-slate-400 text-[15px]">
                       <div className="flex gap-3">
                         <span>👁 {post.stats.views}</span>
                         <span>💬 {post.stats.comments}</span>
                       </div>
                       <span className="text-red-500">❤️</span>
-                    </div>
+                    </div> */}
                   </div>
                 </div>
               </Link>

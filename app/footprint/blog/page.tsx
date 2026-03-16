@@ -2,43 +2,26 @@ import Header from "@/components/header"
 import Footer from "@/components/footer"
 import Image from "next/image"
 import Link from "next/link"
+import { read } from "fs"
 
 const artifacts = [
   {
-    slug: "como-estudiar-la-biblia",
-    img: "/preaching-pictures/church 1.jpeg",
-    title: "Essay on 'How to Study the Bible' by Alicia Vargas - (LBPC)",
-    desc: "Given the extreme socialization of the Bible, through which its message has been dehumanized and...",
-    date: "Mar 20, 2025",
-    readTime: "8 min read",
-    stats: { views: 245, comments: 12, likes: 38 }
-  },
-  {
-    slug: "teologia-latinx",
-    img: "/preaching-pictures/church 17.jpeg",
-    title: "Importance of Latinx Theology (TALL)",
-    desc: "In the context of our studies on Latinx theology, we have studied migrations towards the...",
-    date: "Mar 15, 2025",
+    slug: "be-wise-nuggets",
+    img : "/persistent-prayer.jpg",
+    title: "Could Prayer Be the Believer’s End-Time Survival Strategy?",
+    desc: "In uncertain times, believers often ask: How should we live faithfully in a troubled world? One answer repeatedly echoed in Scripture is prayer. The Lord Jesus Himself modeled a life centered on communion with God, rising early to pray as recorded in Gospel of Mark 1:35. His disciples...",
+    stats: { views: 5, comments: 0 },
+    date: "June 01, 2025",
     readTime: "10 min read",
-    stats: { views: 512, comments: 28, likes: 94 }
   },
   {
-    slug: "un-partido-de-barrio",
-    img: "/preaching-pictures/church 3.jpeg",
-    title: "'A Neighborhood Party' - Revised Vocational Declaration (PIF)",
-    desc: "This faith integration project represents a deep reflection on my ministerial vocation...",
-    date: "Mar 10, 2025",
-    readTime: "7 min read",
-    stats: { views: 189, comments: 8, likes: 45 }
-  },
-  {
-    slug: "espiritu-libertador",
-    img: "/preaching-pictures/com.jpeg",
-    title: "Review of 'The Liberating Spirit' by Eldin Villafañe - (TAHII)",
-    desc: "In the context of our studies on the history of Christianity and the development of its theological thought...",
-    date: "Mar 5, 2025",
-    readTime: "9 min read",
-    stats: { views: 267, comments: 15, likes: 62 }
+    slug: "embracing-stewardship",
+    img : "/environmental.jpg",
+    title: "Embracing Stewardship: A Call to Action for Environmental Care in Ghana",
+    desc: "Many of us are familiar with the biblical call to 'dominate the earth,' but do we truly understand what that means? Instead of seeing dominion as a license for exploitation, it should be viewed as a profound responsibility to nurture and protect the environment.  What if our dominion over the earth is, in fact, a call to stewardship?  This perspective shifts our focus from exploitation to...",
+    stats: { views: 5, comments: 0 },
+    date: "Auguest 18, 2025",
+    readTime: "08 min read",
   }
 ]
 
@@ -61,7 +44,7 @@ export default function BlogPage() {
           <div className="max-w-7xl mx-auto">
             <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
               {artifacts.map((post) => (
-                <Link key={post.slug} href={`/huella-academica/artifact/${post.slug}`}>
+                <Link key={post.slug} href={`/footprint/artifact/${post.slug}`}>
                   <article className="group cursor-pointer overflow-hidden shadow hover:shadow-lg transition-all duration-300 flex flex-col h-full bg-white border border-slate-200 hover:border-slate-300">
                     {/* Featured Image */}
                     <div className="relative h-64 w-full overflow-hidden bg-slate-100">
@@ -96,14 +79,7 @@ export default function BlogPage() {
                         {post.desc}
                       </p>
 
-                      {/* Stats */}
-                      <div className="pt-6 border-t border-slate-200 flex justify-between items-center text-slate-500 text-sm">
-                        <div className="flex gap-4">
-                          <span className="flex items-center gap-1">👁 {post.stats.views}</span>
-                          <span className="flex items-center gap-1">💬 {post.stats.comments}</span>
-                        </div>
-                        <span className="text-red-500">❤️ {post.stats.likes}</span>
-                      </div>
+                    
                     </div>
                   </article>
                 </Link>

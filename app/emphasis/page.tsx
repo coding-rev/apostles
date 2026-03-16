@@ -6,7 +6,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { useState } from "react"
 
-export default function Enfasis() {
+export default function emphasis() {
   const [hoveredCard, setHoveredCard] = useState<number | null>(null)
   // Update these paths to match the files in your /public folder
   const pdfArtifacts = [
@@ -32,7 +32,7 @@ export default function Enfasis() {
     { 
       label: "Youth Organizing & Programs", 
       img: "/preaching-pictures/church 16.jpeg", 
-      url: "/marco-professional",
+      url: "/professional",
       size: "h-85"
     },
     { 
@@ -44,7 +44,7 @@ export default function Enfasis() {
     { 
       label: "Community Engagement", 
       img: "/preaching-pictures/com.jpeg", 
-      url: "/huella-academica",
+      url: "/footprint",
       size: "h-58"
     },
     { 

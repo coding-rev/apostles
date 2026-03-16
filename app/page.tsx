@@ -40,7 +40,7 @@ export default function Home() {
             {/* Text – left, overlapping image */}
             <div className="relative z-20 max-w-xl pt-0 md:pt-28">
               <p className="text-slate-600 text-xs md:text-sm mb-4 md:mb-6">
-                Master of Divinity in Ministry (MDIV)
+                Master of Divinity Ministry (MDIV)
               </p>
               <h1 className="text-3xl md:text-6xl font-serif font-light leading-tight text-slate-900">
                 Robert Junior Owusu
@@ -195,7 +195,7 @@ export default function Home() {
               />
             </div>
             <p className="text-slate-600 text-xs md:text-sm leading-relaxed">
-              Served as an intern and now a minister of the gospel, under the leader of Rev. Andrew Hunt Jnr
+              Served as an intern and now a minister of the gospel, under the leadership of Rev. Andrew Hunt Jnr
               since 2024
             </p>
           </div>
