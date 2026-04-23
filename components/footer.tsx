@@ -44,6 +44,20 @@ export default function Footer() {
                 </a>
               </p>
             </div>
+
+            <h3 className="text-lg md:text-xl font-semibold mt  -4 md:mt-6 text-white">
+              Resume
+            </h3>
+            <div className="space-y-2 md:space-y-3 text-white text-xs md:text-sm">
+              <p>
+                <a
+                  href="/Robert_Owusu_Junior_CV.pdf" target="__blank"
+                  className="hover:text-blue-500 transition-colors"
+                >
+                  View my resume
+                </a>
+              </p>
+            </div>
           </div>
 
           {/* Social Icons */}

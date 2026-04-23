@@ -27,7 +27,7 @@ export default function Home() {
           <div className="max-w-7xl mx-auto relative h-auto md:h-[680px] flex flex-col md:block">
 
             {/* Image container – responsive */}
-            <div className="relative md:absolute md:top-1/2 md:right-0 md:-translate-y-1/2 h-[300px] md:h-[740px] w-full md:w-[66%]  mb-8 md:mb-0">
+            <div className="relative md:absolute md:top-1/2 md:right-0 md:-translate-y-1/2 h-[300px] md:h-[740px] w-full md:w-[55%]  mb-8 md:mb-0">
               <Image
                 src="/homepage/robert.jpeg"
                 alt="Owusu JuniorRobert"
@@ -40,7 +40,7 @@ export default function Home() {
             {/* Text – left, overlapping image */}
             <div className="relative z-20 max-w-xl pt-0 md:pt-28">
               <p className="text-slate-600 text-xs md:text-sm mb-4 md:mb-6">
-                Master of Divinity Ministry (MDIV)
+                Master of Divinity (MDIV)
               </p>
               <h1 className="text-3xl md:text-6xl font-serif font-light leading-tight text-slate-900">
                 Robert Junior Owusu
